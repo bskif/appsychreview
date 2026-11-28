@@ -20365,6 +20365,126 @@
           }
         ]
       }
+    },
+    {
+      "test_id": "quick-v1",
+      "name": "Quick Diagnostic: All Units",
+      "type": "quick",
+      "unit": null,
+      "version": 1,
+      "status": "published",
+      "time_limit_minutes": 29,
+      "reporting": {
+        "min_items_topic": 3,
+        "min_items_unit": 4,
+        "min_items_skill": 8
+      },
+      "recipe": {
+        "order": "mixed",
+        "slots": [
+          {
+            "topics": [
+              "0.3",
+              "0.4"
+            ],
+            "count": 2
+          },
+          {
+            "topic": "1.6",
+            "count": 1
+          },
+          {
+            "topics": [
+              "1.3",
+              "1.4",
+              "1.5"
+            ],
+            "count": 2
+          },
+          {
+            "topics": [
+              "2.1",
+              "2.2"
+            ],
+            "count": 2
+          },
+          {
+            "topics": [
+              "2.3",
+              "2.8"
+            ],
+            "count": 1
+          },
+          {
+            "topic": "3.2",
+            "count": 1
+          },
+          {
+            "topic": "3.8",
+            "count": 1
+          },
+          {
+            "topics": [
+              "3.4",
+              "3.7"
+            ],
+            "count": 1
+          },
+          {
+            "topics": [
+              "3.1",
+              "3.5",
+              "3.6",
+              "3.9"
+            ],
+            "count": 1
+          },
+          {
+            "topic": "4.3",
+            "count": 2
+          },
+          {
+            "topic": "4.1",
+            "count": 1
+          },
+          {
+            "topics": [
+              "4.2",
+              "4.4",
+              "4.5",
+              "4.6",
+              "4.7"
+            ],
+            "count": 1
+          },
+          {
+            "topic": "5.1",
+            "count": 1
+          },
+          {
+            "topic": "5.4",
+            "count": 1
+          },
+          {
+            "topics": [
+              "5.2",
+              "5.3",
+              "5.5"
+            ],
+            "count": 1
+          },
+          {
+            "skill_focused": true,
+            "kind": "set",
+            "size": 3,
+            "count": 1
+          },
+          {
+            "skill_focused": true,
+            "count": 2
+          }
+        ]
+      }
     }
   ]
 }
