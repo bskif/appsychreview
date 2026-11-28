@@ -568,7 +568,7 @@
         skill: function (b) { return (b.n >= 5 && Object.keys(b.att).length >= 2) ? 'full' : 'hidden'; }
     };
 
-    /* Up to 3 content priorities, ranked by (1 - score) x how often the topic is on the real exam */
+    /* Up to 3 content priorities, ranked by (1 - score) x the topic's emphasis weight */
     DX.priorities = function (ctx, A) {
         var out = [];
         var P = A.poolStats.topic;
