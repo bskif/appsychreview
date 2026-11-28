@@ -253,7 +253,7 @@
             ]));
             if (weakest) {
                 p.appendChild(h('p', { text: 'Your lowest unit so far is ' + weakest.u + ': ' + (ctx.unitTitles[weakest.u] || '') + ' at ' + weakest.pct + '%.' }));
-                p.appendChild(linkRow([{ href: 'studyguide', label: 'Open the study guides' }, { href: 'flashcards', label: 'Flashcards' }, { href: 'quiz', label: 'Quick Check quiz' }]));
+                p.appendChild(linkRow([{ href: 'studyguide', label: 'Open the study guides' }, { href: 'flashcards', label: 'Flashcards' }, { href: 'quiz', label: 'Practice quiz' }]));
             }
         }
 
@@ -261,7 +261,7 @@
             p.appendChild(h('h3', { class: 'dx-group-title', text: 'Skills to work on' }));
             skills.forEach(function (s) {
                 var links = s.guides.map(function (g) { return { href: DX.guideLink(g), label: 'Study guide ' + g }; });
-                links.push({ href: 'quiz', label: 'Quick Check quiz' });
+                links.push({ href: 'quiz', label: 'Practice quiz' });
                 p.appendChild(h('div', { class: 'dx-prio' }, [
                     h('h3', { text: DX.PRACTICE[s.key] }),
                     h('p', { class: 'why', text: s.pct + '% correct (' + s.c + ' of ' + s.n + ' questions). These questions appear in every unit, so improving here raises every score.' }),
@@ -272,7 +272,7 @@
 
         p.appendChild(h('h3', { class: 'dx-group-title', text: 'A simple routine' }));
         var ol = h('ol', { class: 'plain' });
-        ['Read the study guide for your top priority topic.', 'Drill it with flashcards, then the Quick Check quiz.', 'Play a game to make the terms stick.', 'Come back for another diagnostic test in a week or two. Your results combine, so the picture gets more accurate each time.'].forEach(function (t) { ol.appendChild(h('li', { text: t })); });
+        ['Read the study guide for your top priority topic.', 'Drill it with flashcards, then the practice quiz.', 'Play a game to make the terms stick.', 'Come back for another diagnostic test in a week or two. Your results combine, so the picture gets more accurate each time.'].forEach(function (t) { ol.appendChild(h('li', { text: t })); });
         p.appendChild(ol);
         return p;
     }
