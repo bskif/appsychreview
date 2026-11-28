@@ -56,8 +56,7 @@
     }
 
     function examTag(id) {
-        var w = ctx.weights[id];
-        return w ? w.band + ' on the exam' : '';
+        return '';
     }
 
     function unitRows(S, pooled) {
@@ -229,12 +228,10 @@
         var skills = DX.skillPriorities(A);
 
         if (pri.length) {
-            p.appendChild(h('p', { class: 'dx-sub', text: 'Topics are ranked by how much room you have to improve and how often the topic shows up on real AP practice exams.' }));
+            p.appendChild(h('p', { class: 'dx-sub', text: 'Topics are ranked by how much room you have to improve and how much emphasis AP Psychology places on the topic. These priorities are our suggestion, not a prediction of what will be on your exam.' }));
             var list = h('ol', { class: 'dx-prio-list' });
             pri.forEach(function (x) {
-                var w = ctx.weights[x.id];
                 var why = x.pct + '% correct (' + x.c + ' of ' + x.n + ' questions).';
-                if (w) { why += ' ' + w.band + ' on real exams: about ' + (Math.round(w.avg * 10) / 10) + ' of 75 questions.'; }
                 list.appendChild(h('li', { class: 'dx-prio' }, [
                     h('h3', {}, [h('a', { class: 'dx-toplink', href: DX.guideLink(x.id), text: DX.topicLabel(ctx, x.id) })]),
                     h('p', { class: 'why', text: why }),
