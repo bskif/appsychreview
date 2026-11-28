@@ -76,18 +76,31 @@
             var table = h('table', { class: 'dx-history' });
             table.appendChild(h('thead', {}, [h('tr', {}, ['Date', 'Test', 'Score', 'Time', ''].map(function (x) { return h('th', { scope: 'col', text: x }); }))]));
             var tb = h('tbody');
-            history.forEach(function (a) {
+            var LIMIT = 5;
+            history.forEach(function (a, idx) {
                 var s = scoreOf(ctx, a);
-                tb.appendChild(h('tr', {}, [
+                var tr = h('tr', {}, [
                     h('td', { text: DX.fmtDate(a.submittedAt) }),
                     h('td', { text: a.name || a.testId }),
                     h('td', { text: s.c + ' of ' + s.n + ' (' + DX.pct(s.c, s.n) + '%)' }),
                     h('td', { text: a.timed ? DX.fmtDuration(a.activeMs) + ' (timed)' : DX.fmtDuration(a.activeMs) }),
                     h('td', {}, [h('a', { href: 'diagnostic-results?attempt=' + encodeURIComponent(a.id) + previewSuffix, text: 'View results' })])
-                ]));
+                ]);
+                if (idx >= LIMIT) { tr.hidden = true; tr.className = 'dx-more'; }
+                tb.appendChild(tr);
             });
             table.appendChild(tb);
             box.appendChild(table);
+            if (history.length > LIMIT) {
+                var moreBtn = h('button', { type: 'button', class: 'dx-btn quiet', text: 'Show all ' + history.length + ' results' });
+                var expanded = false;
+                moreBtn.addEventListener('click', function () {
+                    expanded = !expanded;
+                    Array.prototype.forEach.call(tb.querySelectorAll('.dx-more'), function (r) { r.hidden = !expanded; });
+                    moreBtn.textContent = expanded ? 'Show only the latest ' + LIMIT : 'Show all ' + history.length + ' results';
+                });
+                box.appendChild(h('p', {}, [moreBtn]));
+            }
         }
 
         var row = h('div', { class: 'dx-clear-row' });
@@ -109,6 +122,11 @@
         row.appendChild(confirmBox);
         box.appendChild(row);
         box.appendChild(h('p', { class: 'dx-note', text: 'Saved in this browser only. On a shared or school computer, use Clear history when you are done.' }));
+
+        /* Students who already have results see them first; first-time visitors see how it works first. */
+        var panel = document.getElementById('dxHistPanel');
+        var notices = document.getElementById('dxNotices');
+        if (panel && notices && history.length) { notices.parentNode.insertBefore(panel, notices.nextSibling); }
     }
 
     DX.load().then(function (ctx) {
