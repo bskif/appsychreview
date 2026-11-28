@@ -601,8 +601,8 @@
         var game = GAMES[((parseInt(parts[0], 10) || 0) * 3 + (parseInt(parts[1], 10) || 0)) % GAMES.length];
         return [
             { href: 'overviews/topic' + topicId, label: 'Study guide ' + topicId },
-            { href: 'flashcards', label: 'Flashcards' },
-            { href: 'quiz', label: 'Quick Check quiz' },
+            { href: 'flashcards?topic=' + encodeURIComponent(topicId), label: 'Flashcards' },
+            { href: 'quiz?topic=' + encodeURIComponent(topicId), label: 'Practice quiz' },
             { href: game.href, label: 'Play ' + game.name }
         ];
     };
