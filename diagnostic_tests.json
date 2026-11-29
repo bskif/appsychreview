@@ -296,6 +296,126 @@
         "license": null
       },
       "data": {}
+    },
+    "fig-0020": {
+      "figure_id": "fig-0020",
+      "file": "images/diagnostics/fig-0020.svg",
+      "type": "line_two",
+      "alt": "Line graph. Mean odor intensity rating at Start, 5, 10 and 15 minutes. Strong scent group: 9, 6, 4, 3. Weak scent group: 5, 3, 2, 1. Y-axis: mean intensity rating, 0 to 10.",
+      "caption": "Perceived Odor Intensity Over Time",
+      "source": {
+        "kind": "generated_from_data",
+        "data_file": "data/figures/fig-0020.json",
+        "tool": "Python SVG script (ex.py)",
+        "attribution": null,
+        "license": null
+      },
+      "data": {}
+    },
+    "fig-0021": {
+      "figure_id": "fig-0021",
+      "file": "images/diagnostics/fig-0021.svg",
+      "type": "bar_simple",
+      "alt": "Bar graph. Impulse size as a percent of maximum for a weak stimulus: 0; threshold stimulus: 100; strong stimulus: 100; very strong stimulus: 100.",
+      "caption": "Neural Impulse Size by Stimulus Strength",
+      "source": {
+        "kind": "generated_from_data",
+        "data_file": "data/figures/fig-0021.json",
+        "tool": "Python SVG script (ex.py)",
+        "attribution": null,
+        "license": null
+      },
+      "data": {}
+    },
+    "fig-0022": {
+      "figure_id": "fig-0022",
+      "file": "images/diagnostics/fig-0022.svg",
+      "type": "scatter",
+      "alt": "Scatterplot. Monday score on the x-axis and Friday score on the y-axis, 90 to 125. Ten students; every point lies close to a straight rising line, for example 95 and 96, 110 and 110, 121 and 120.",
+      "caption": "Intelligence Test Scores on Two Days",
+      "source": {
+        "kind": "generated_from_data",
+        "data_file": "data/figures/fig-0022.json",
+        "tool": "Python SVG script (ex.py)",
+        "attribution": null,
+        "license": null
+      },
+      "data": {}
+    },
+    "fig-0023": {
+      "figure_id": "fig-0023",
+      "file": "images/diagnostics/fig-0023.svg",
+      "type": "bar_simple",
+      "alt": "Bar graph. Mean lever presses in 30 minutes after pellets stopped. Rats reinforced for every press: 12. Rats reinforced after a varied number of presses: 41.",
+      "caption": "Lever Presses After Pellets Stopped",
+      "source": {
+        "kind": "generated_from_data",
+        "data_file": "data/figures/fig-0023.json",
+        "tool": "Python SVG script (ex.py)",
+        "attribution": null,
+        "license": null
+      },
+      "data": {}
+    },
+    "fig-0024": {
+      "figure_id": "fig-0024",
+      "file": "images/diagnostics/fig-0024.svg",
+      "type": "bar_simple",
+      "alt": "Bar graph. Mean reaction time in milliseconds for three age groups. Age 20: 250. Age 40: 280. Age 60: 320.",
+      "caption": "Mean Reaction Time by Age Group",
+      "source": {
+        "kind": "generated_from_data",
+        "data_file": "data/figures/fig-0024.json",
+        "tool": "Python SVG script (ex.py)",
+        "attribution": null,
+        "license": null
+      },
+      "data": {}
+    },
+    "fig-0025": {
+      "figure_id": "fig-0025",
+      "file": "images/diagnostics/fig-0025.svg",
+      "type": "bar_simple",
+      "alt": "Bar graph. Mean self-rated effort on a 0 to 10 scale by team size. Teams of 2 people: 8. Teams of 5 people: 7. Teams of 10 people: 5. Teams of 20 people: 3.",
+      "caption": "Mean Self-Rated Effort by Team Size",
+      "source": {
+        "kind": "generated_from_data",
+        "data_file": "data/figures/fig-0025.json",
+        "tool": "Python SVG script (ex.py)",
+        "attribution": null,
+        "license": null
+      },
+      "data": {}
+    },
+    "fig-0026": {
+      "figure_id": "fig-0026",
+      "file": "images/diagnostics/fig-0026.svg",
+      "type": "bar_simple",
+      "alt": "Bar graph. Enjoyment ratings on a 0 to 10 scale for five students. Student 1: 8. Student 2: 8. Student 3: 6. Student 4: 5. Student 5: 3.",
+      "caption": "Enjoyment Ratings of a Boring Task",
+      "source": {
+        "kind": "generated_from_data",
+        "data_file": "data/figures/fig-0026.json",
+        "tool": "Python SVG script (ex.py)",
+        "attribution": null,
+        "license": null
+      },
+      "data": {}
+    },
+    "fig-0027": {
+      "figure_id": "fig-0027",
+      "file": "images/diagnostics/fig-0027.svg",
+      "type": "line_two",
+      "alt": "Line graph. Mean happiness score from 0 to 100 at Start, 1 week, 1 month and 3 months. Strengths exercise group: 40, 43, 47, 52. Control activity group: 60, 60, 61, 61.",
+      "caption": "Mean Happiness Score Over Time",
+      "source": {
+        "kind": "generated_from_data",
+        "data_file": "data/figures/fig-0027.json",
+        "tool": "Python SVG script (ex.py)",
+        "attribution": null,
+        "license": null
+      },
+      "data": {}
     }
   },
   "stimuli": {
@@ -534,6 +654,47 @@
       "figure_ids": [
         "fig-0019"
       ]
+    },
+    "stim-0018": {
+      "stimulus_id": "stim-0018",
+      "type": "text+figure",
+      "text": "Dr. Alvarez studied how people respond to a constant odor. She randomly assigned 60 volunteers to sit in a room with either a strong lavender scent or a weak lavender scent. Each volunteer rated the intensity of the smell on a scale from 0 (no smell) to 10 (very strong) at the start and again after 5, 10 and 15 minutes in the room. The graph shows the mean rating for each group at each time.",
+      "table": null,
+      "figure_ids": [
+        "fig-0020"
+      ]
+    },
+    "stim-0019": {
+      "stimulus_id": "stim-0019",
+      "type": "text",
+      "text": "A researcher surveyed 200 adults. Each person reported how many news stories about airplane crashes he or she remembered from the past year and then estimated the chance of dying in an airplane crash. People who remembered more news stories gave higher estimates of the chance. The correlation between the two measures was +.62.",
+      "table": null,
+      "figure_ids": []
+    },
+    "stim-0020": {
+      "stimulus_id": "stim-0020",
+      "type": "text+figure",
+      "text": "Dr. Chen studied how reinforcement schedules affect persistence. She randomly assigned 40 rats to two groups. One group received a food pellet after every lever press during training. The other group received a pellet after an unpredictable number of presses, on average every fifth press. After training, lever presses no longer produced pellets. She counted the lever presses each rat made in the next 30 minutes. The graph shows the mean for each group.",
+      "table": null,
+      "figure_ids": [
+        "fig-0023"
+      ]
+    },
+    "stim-0021": {
+      "stimulus_id": "stim-0021",
+      "type": "text+figure",
+      "text": "An industrial-organizational psychologist surveyed 200 employees who each worked on one team project. Employees reported the size of their team and rated how much effort they personally put in, from 0 (none) to 10 (maximum). The graph shows the mean effort rating for employees on teams of each size.",
+      "table": null,
+      "figure_ids": [
+        "fig-0025"
+      ]
+    },
+    "stim-0022": {
+      "stimulus_id": "stim-0022",
+      "type": "text",
+      "text": "A health psychologist studied how stress affects blood pressure in five student volunteers. She told them that each would soon give a speech to a panel of experts, and she measured each volunteer's systolic blood pressure just before the speech. The readings were 110, 120, 125, 125 and 160. Several volunteers also reported pounding hearts and sweaty palms when first told about the speech. After the study, she explained its purpose to the volunteers. She then posted each volunteer's name and blood pressure reading on a bulletin board outside her lab.",
+      "table": null,
+      "figure_ids": []
     }
   },
   "questions": {
@@ -20011,6 +20172,3175 @@
       "created": "2026-11-27",
       "reviewed_by": "SB",
       "published": "2026-11-27"
+    },
+    "dq-0485": {
+      "id": "dq-0485",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.6",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "2.B",
+      "lo": "1.6.A",
+      "ek": [
+        "1.6.A.2"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0018",
+      "stimulus_id": "stim-0018",
+      "figure_ids": [
+        "fig-0020"
+      ],
+      "question": "Which of the following is the independent variable in this study?",
+      "options": [
+        "The mean intensity rating",
+        "The time of each rating",
+        "The strength of the lavender scent",
+        "The 0 to 10 rating scale"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. The researcher assigned volunteers to a strong or weak scent, so scent strength is the independent variable.",
+      "distractor_notes": {
+        "A": "This is the dependent variable, which the researcher measured.",
+        "B": "Time marks when ratings were taken; the researcher assigned the scent strength.",
+        "D": "The scale is the measuring tool, not a condition the researcher assigned."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0486": {
+      "id": "dq-0486",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.6",
+      "topic_secondary": [
+        "0.5"
+      ],
+      "skill": "3.C",
+      "lo": "1.6.A",
+      "ek": [
+        "1.6.A.2"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0018",
+      "stimulus_id": "stim-0018",
+      "figure_ids": [
+        "fig-0020"
+      ],
+      "question": "According to the graph, by how many points did the mean rating of the strong-scent group fall from the start to the 15-minute mark?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "9"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. The strong-scent group fell from 9 at the start to 3 at 15 minutes, a drop of 6 points.",
+      "distractor_notes": {
+        "A": "3 is the group's rating at 15 minutes, not the change.",
+        "B": "4 is the difference between the two groups at the start.",
+        "D": "9 is the group's rating at the start, not the change."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0487": {
+      "id": "dq-0487",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.6",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "1.A",
+      "lo": "1.6.A",
+      "ek": [
+        "1.6.A.2"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0018",
+      "stimulus_id": "stim-0018",
+      "figure_ids": [
+        "fig-0020"
+      ],
+      "question": "Which of the following concepts best explains the pattern shown for both groups?",
+      "options": [
+        "Sensory adaptation",
+        "Absolute threshold",
+        "Sensory interaction",
+        "Just-noticeable difference"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Diminished sensitivity to a constant stimulus is sensory adaptation.",
+      "distractor_notes": {
+        "B": "Absolute threshold is the intensity detected half the time, not a decline over time.",
+        "C": "Sensory interaction is senses working together.",
+        "D": "The just-noticeable difference is the smallest detectable change between stimuli."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0488": {
+      "id": "dq-0488",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.1",
+      "topic_secondary": [
+        "0.4"
+      ],
+      "skill": "2.D",
+      "lo": "1.1.A",
+      "ek": [
+        "1.1.A.3"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A researcher studying whether genes influence shyness uses adoption agency records to find adult adoptees. She emails each person, saying, \"We know you were adopted and want to study how that shaped you,\" though no one agreed to be contacted. Which of the following ethical guidelines is she most clearly failing to follow?",
+      "options": [
+        "Participants must be debriefed about the purpose once the study ends",
+        "Participants must be randomly assigned to a treatment condition",
+        "Researchers must share the raw data with the participants' families",
+        "Participants must give informed consent before taking part"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. People must agree to take part after learning what a study involves, and these adoptees never agreed.",
+      "distractor_notes": {
+        "A": "Debriefing happens after a study, and no study has taken place yet.",
+        "B": "Random assignment is a design feature, not an ethical guideline.",
+        "C": "Sharing raw data with families is not a standard ethical requirement."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0489": {
+      "id": "dq-0489",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.2",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "1.2.A",
+      "ek": [
+        "1.2.A.2.i"
+      ],
+      "format": "standalone_direct",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "Which of the following governs involuntary processes such as heart rate and digestion?",
+      "options": [
+        "The somatic nervous system",
+        "The autonomic nervous system",
+        "The corpus callosum",
+        "The cerebellum"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. The autonomic nervous system governs involuntary processes.",
+      "distractor_notes": {
+        "A": "The somatic nervous system governs voluntary processes.",
+        "C": "The corpus callosum connects the two hemispheres of the brain.",
+        "D": "The cerebellum coordinates muscle movement and balance."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "recall",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0490": {
+      "id": "dq-0490",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.3",
+      "topic_secondary": [],
+      "skill": "3.A",
+      "lo": "1.3.B",
+      "ek": [
+        "1.3.B.1"
+      ],
+      "format": "standalone_visual",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [
+        "fig-0021"
+      ],
+      "question": "The graph shows how the size of a neuron's impulse changed as different stimulus strengths were applied. Which of the following principles does the graph best illustrate?",
+      "options": [
+        "The all-or-none principle",
+        "The refractory period",
+        "Reuptake",
+        "Resting potential"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. A neuron either fires at full size or does not fire, which is the all-or-none principle.",
+      "distractor_notes": {
+        "B": "The refractory period is a brief rest after firing, not impulse size.",
+        "C": "Reuptake is the return of neurotransmitter to the sending neuron.",
+        "D": "Resting potential is the neuron's state before it fires."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0491": {
+      "id": "dq-0491",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.3",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "1.3.B",
+      "ek": [
+        "1.3.B.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A patient is prescribed a medication that increases the activity of GABA. Which of the following effects is most likely?",
+      "options": [
+        "Neurons fire more often, which increases muscle movement",
+        "Neurons release more acetylcholine, which improves memory",
+        "The reuptake of dopamine stops, which raises mood",
+        "Neurons become less likely to fire, calming the person"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. GABA is an inhibitory neurotransmitter, making an action potential less likely.",
+      "distractor_notes": {
+        "A": "GABA is inhibitory, so neurons become less likely to fire.",
+        "B": "GABA does not cause release of acetylcholine.",
+        "C": "This describes a different effect, not GABA's."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0492": {
+      "id": "dq-0492",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.3",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "1.3.B",
+      "ek": [
+        "1.3.B.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "After a long run, a man feels reduced pain and a surge of pleasure. Which of the following chemicals most likely contributed to this experience?",
+      "options": [
+        "Substance P",
+        "Endorphins",
+        "Acetylcholine",
+        "Glutamate"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. Endorphins reduce pain and produce pleasure.",
+      "distractor_notes": {
+        "A": "Substance P carries pain signals instead of reducing pain.",
+        "C": "Acetylcholine is linked to muscle action and memory.",
+        "D": "Glutamate is a major excitatory neurotransmitter."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0493": {
+      "id": "dq-0493",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.4",
+      "topic_secondary": [
+        "0.1"
+      ],
+      "skill": "1.B",
+      "lo": "1.4.A",
+      "ek": [
+        "1.4.A.5"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "After hearing that people are either left-brained or right-brained, a student notices every analytical friend and every artistic friend who fits the idea and ignores the many who do not. Which of the following cognitive biases is the student showing?",
+      "options": [
+        "Hindsight bias",
+        "Overconfidence",
+        "Confirmation bias",
+        "Self-serving bias"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Noticing only evidence that fits a belief is confirmation bias.",
+      "distractor_notes": {
+        "A": "Hindsight bias is believing an outcome was predictable after it happened.",
+        "B": "Overconfidence is being more certain than is justified.",
+        "D": "Self-serving bias credits successes to oneself and failures to circumstances."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0494": {
+      "id": "dq-0494",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.4",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "1.4.A",
+      "ek": [
+        "1.4.A.5.ii"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A woman whose corpus callosum was severed sees a picture of a key flashed only in her left visual field. She cannot say what she saw, but her left hand picks a key out of a bag of objects. Which of the following best explains why she cannot name the object?",
+      "options": [
+        "The image went to the right hemisphere, not the speech centers",
+        "Her occipital lobes were damaged, so she could not see the key",
+        "Her left hand cannot send signals to the motor cortex",
+        "Her cerebellum could not coordinate the movement of her mouth"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Language areas are usually in the left hemisphere, and the left visual field projects to the right hemisphere.",
+      "distractor_notes": {
+        "B": "She could see the key, as shown by her left hand picking it out.",
+        "C": "Her left hand moved correctly, so its signals were working.",
+        "D": "The cerebellum is not why she cannot name the object."
+      },
+      "difficulty": "hard",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0495": {
+      "id": "dq-0495",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.4",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "1.4.A",
+      "ek": [
+        "1.4.A.5.i"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "After a stroke, a man understands what others say but can speak only a few halting words. Damage to which of the following areas most likely caused his difficulty?",
+      "options": [
+        "Wernicke's area",
+        "The hippocampus",
+        "The occipital lobe",
+        "Broca's area"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. Broca's area is responsible for speech production, and damage to it causes aphasia.",
+      "distractor_notes": {
+        "A": "Wernicke's area is responsible for speech comprehension, which he has.",
+        "B": "The hippocampus is linked to forming new memories.",
+        "C": "The occipital lobes control visual processing."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0496": {
+      "id": "dq-0496",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.5",
+      "topic_secondary": [
+        "0.4"
+      ],
+      "skill": "2.C",
+      "lo": "1.5.A",
+      "ek": [
+        "1.5.A.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A researcher stands outside the school library at 7 a.m. and surveys students walking in about how many hours they sleep. She uses the results to estimate how much sleep all students at the school get. Which of the following is the biggest problem with her conclusion?",
+      "options": [
+        "Surveys cannot be used to study how much people sleep at night",
+        "The students she surveyed may not represent all students",
+        "She should have measured the students' sleep in a laboratory",
+        "The survey asked about sleep hours instead of sleep stages"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. Students at the library at 7 a.m. are an unrepresentative sample of the school.",
+      "distractor_notes": {
+        "A": "Surveys can ask about sleep; the problem is who was surveyed.",
+        "C": "A laboratory is not required to estimate average sleep.",
+        "D": "Sleep hours are a reasonable question; the sample is the problem."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0497": {
+      "id": "dq-0497",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.5",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "1.5.A",
+      "ek": [
+        "1.5.A.3.ii"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "After two nights of very little sleep, a student sleeps 10 hours and has unusually vivid, frequent dreams. Which of the following best explains this?",
+      "options": [
+        "Hypnagogic sensations",
+        "Narcolepsy",
+        "REM rebound",
+        "Insomnia"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Increased REM sleep after REM deprivation is REM rebound.",
+      "distractor_notes": {
+        "A": "Hypnagogic sensations occur as a person enters Stage 1 sleep.",
+        "B": "Narcolepsy involves sudden sleep attacks during the day.",
+        "D": "Insomnia is trouble falling or staying asleep."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0498": {
+      "id": "dq-0498",
+      "status": "published",
+      "unit": "Unit 1",
+      "topic": "1.6",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "1.6.B",
+      "ek": [
+        "1.6.B.3"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "After walking from bright sunlight into a dark theater, a woman at first sees almost nothing but after about 20 minutes can see the seats clearly. Which of the following cells are most responsible for this improvement?",
+      "options": [
+        "Rods",
+        "Cones",
+        "Hair cells",
+        "Olfactory receptor cells"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Rods are active in low light and drive dark adaptation.",
+      "distractor_notes": {
+        "B": "Cones detect color and detail, mostly in bright light.",
+        "C": "Hair cells are sensory cells of the ear.",
+        "D": "Olfactory receptor cells detect smells."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0499": {
+      "id": "dq-0499",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.2",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "2.A",
+      "lo": "2.2.A",
+      "ek": [
+        "2.2.A.4"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0019",
+      "stimulus_id": "stim-0019",
+      "figure_ids": [],
+      "question": "Which of the following research methods did the researcher use?",
+      "options": [
+        "Experimental research",
+        "Correlational research",
+        "Case study",
+        "Naturalistic observation"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. The researcher measured two variables and computed a correlation, so this is correlational research.",
+      "distractor_notes": {
+        "A": "No variable was manipulated and no one was assigned to conditions.",
+        "C": "A case study examines one person or group in depth, not 200 adults.",
+        "D": "The researcher asked people questions instead of watching behavior."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0500": {
+      "id": "dq-0500",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.2",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "2.C",
+      "lo": "2.2.A",
+      "ek": [
+        "2.2.A.4"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0019",
+      "stimulus_id": "stim-0019",
+      "figure_ids": [],
+      "question": "Which of the following conclusions is best supported by the study's results?",
+      "options": [
+        "Hearing news stories causes people to overestimate the danger",
+        "People with higher estimates seek out more news stories",
+        "The estimates were inaccurate because the sample was too large",
+        "Remembering more stories is related to higher estimates"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. A correlation shows a relationship but cannot show cause, so only the stated relationship is supported.",
+      "distractor_notes": {
+        "A": "A correlation cannot show that one variable causes the other.",
+        "B": "A correlation cannot show which variable influences the other.",
+        "C": "A larger sample usually improves accuracy."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0501": {
+      "id": "dq-0501",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.2",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "1.A",
+      "lo": "2.2.A",
+      "ek": [
+        "2.2.A.4"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0019",
+      "stimulus_id": "stim-0019",
+      "figure_ids": [],
+      "question": "Which of the following concepts best explains why people who remembered more stories gave higher estimates?",
+      "options": [
+        "Availability heuristic",
+        "Representativeness heuristic",
+        "Functional fixedness",
+        "Gambler's fallacy"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Judging how likely something is by how easily examples come to mind is the availability heuristic.",
+      "distractor_notes": {
+        "B": "This judges likelihood by how well something fits a typical example.",
+        "C": "This is failing to see a new use for a familiar object.",
+        "D": "This is believing past chance events affect future ones."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0502": {
+      "id": "dq-0502",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.8",
+      "topic_secondary": [],
+      "skill": "3.A",
+      "lo": "2.8.B",
+      "ek": [
+        "2.8.B.2.iii"
+      ],
+      "format": "standalone_visual",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [
+        "fig-0022"
+      ],
+      "question": "The scatterplot shows scores for ten students who took the same intelligence test on Monday and again on Friday. Which of the following does the graph best illustrate about the test?",
+      "options": [
+        "Low test-retest reliability",
+        "High predictive validity",
+        "High test-retest reliability",
+        "High construct validity"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Nearly identical scores on two days show consistent results, which is high test-retest reliability.",
+      "distractor_notes": {
+        "A": "Scores stayed nearly the same, so reliability is not low.",
+        "B": "Predictive validity compares scores with a later outcome, not retest scores.",
+        "D": "Construct validity is not shown by comparing two administrations."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0503": {
+      "id": "dq-0503",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.1",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "2.1.A",
+      "ek": [
+        "2.1.A.4"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A woman looks at a circle drawn with small gaps in its outline and still sees it as a complete circle. Which of the following gestalt principles best explains this?",
+      "options": [
+        "Proximity",
+        "Closure",
+        "Similarity",
+        "Figure and ground"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. Filling in gaps to see a complete form is the principle of closure.",
+      "distractor_notes": {
+        "A": "Proximity groups objects that are near one another.",
+        "C": "Similarity groups objects that look alike.",
+        "D": "Figure and ground separates an object from its background."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "recall",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0504": {
+      "id": "dq-0504",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.1",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "2.1.A",
+      "ek": [
+        "2.1.A.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A man easily reads a sentence with several missing letters because he expects the words to be familiar. Which of the following best describes the process he is using?",
+      "options": [
+        "Bottom-up processing",
+        "Sensory adaptation",
+        "Perceptual constancy",
+        "Top-down processing"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. Using expectations and experience to interpret sensory input is top-down processing.",
+      "distractor_notes": {
+        "A": "Bottom-up processing builds perception from the sensory input alone.",
+        "B": "Sensory adaptation is reduced response to constant stimulation.",
+        "C": "Perceptual constancy is seeing objects as stable despite changes in input."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0505": {
+      "id": "dq-0505",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.1",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "2.1.B",
+      "ek": [
+        "2.1.B.3"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "As a friend walks away down a long hallway, her image on your retina gets smaller, yet you still see her as the same height. Which of the following best explains this?",
+      "options": [
+        "Shape constancy",
+        "Size constancy",
+        "Interposition",
+        "Closure"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. Seeing an object as the same size despite a changing retinal image is size constancy.",
+      "distractor_notes": {
+        "A": "Shape constancy keeps an object's shape stable as its angle changes.",
+        "C": "Interposition is a depth cue in which a nearer object blocks a farther one.",
+        "D": "Closure is filling in gaps to see a complete form."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0506": {
+      "id": "dq-0506",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.1",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "2.1.A",
+      "ek": [
+        "2.1.A.5.i"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "While talking to a friend at a loud party, a student suddenly hears her own name spoken across the room. Which of the following best explains this?",
+      "options": [
+        "Cocktail party effect",
+        "Inattentional blindness",
+        "Change blindness",
+        "Sensory adaptation"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Noticing meaningful information while attending to one conversation is the cocktail party effect.",
+      "distractor_notes": {
+        "B": "This is failing to notice a visible object when attention is elsewhere.",
+        "C": "This is failing to notice a change in a visual scene.",
+        "D": "This is reduced sensitivity to a constant stimulus."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "recall",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0507": {
+      "id": "dq-0507",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.3",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "2.3.A",
+      "ek": [
+        "2.3.A.1.iii"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "On her way home, a student remembers that she needs to stop at the post office and mail a letter. Which of the following types of memory is she using?",
+      "options": [
+        "Episodic memory",
+        "Semantic memory",
+        "Procedural memory",
+        "Prospective memory"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. Remembering to do something in the future is prospective memory.",
+      "distractor_notes": {
+        "A": "Episodic memory is memory of personal events.",
+        "B": "Semantic memory is memory of facts and general knowledge.",
+        "C": "Procedural memory is memory of how to do a skill."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0508": {
+      "id": "dq-0508",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.3",
+      "topic_secondary": [
+        "0.1"
+      ],
+      "skill": "1.B",
+      "lo": "2.3.A",
+      "ek": [
+        "2.3.A.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "After skimming her notes once, a student feels certain she remembers everything, but she scores far lower on the test than she predicted. Which of the following cognitive biases does this best illustrate?",
+      "options": [
+        "Hindsight bias",
+        "Confirmation bias",
+        "Overconfidence",
+        "Self-serving bias"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Being more certain than the evidence justifies is overconfidence.",
+      "distractor_notes": {
+        "A": "Hindsight bias is believing an outcome was predictable after it happened.",
+        "B": "Confirmation bias is favoring information that fits existing beliefs.",
+        "D": "Self-serving bias credits successes to oneself and failures to circumstances."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0509": {
+      "id": "dq-0509",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.4",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "2.B",
+      "lo": "2.4.A",
+      "ek": [
+        "2.4.A.4"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A teacher wants to test the spacing effect. She lets students choose whether to study vocabulary in one long session or in several short sessions, then compares their quiz scores. Which of the following is the biggest flaw in this design?",
+      "options": [
+        "The quiz was given to the students",
+        "Students chose their own conditions",
+        "Study time was divided into sessions",
+        "The students all studied vocabulary words"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. Without random assignment, the students' choices could account for the difference, so the design has a confound.",
+      "distractor_notes": {
+        "A": "Giving a quiz is how the dependent variable is measured.",
+        "C": "Dividing study time is the independent variable, not a flaw.",
+        "D": "Using the same material in both groups is a good control."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0510": {
+      "id": "dq-0510",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.5",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "2.C",
+      "lo": "2.5.A",
+      "ek": [
+        "2.5.A.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A researcher surveys students about how often they use elaborative rehearsal and finds a correlation of +.70 with their grades. She concludes that elaborative rehearsal improves grades. Which of the following is the best criticism of her conclusion?",
+      "options": [
+        "Correlation does not show cause",
+        "A correlation of +.70 is too weak to interpret",
+        "A survey cannot ask students about their study habits",
+        "Grades cannot be measured with numbers"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Correlational data cannot show cause, so another factor or reverse direction could explain the result.",
+      "distractor_notes": {
+        "B": "A correlation of +.70 is strong.",
+        "C": "Surveys can measure self-reported habits.",
+        "D": "Grades are commonly measured with numbers."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0511": {
+      "id": "dq-0511",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.6",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "2.6.A",
+      "ek": [
+        "2.6.A.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "Students who take a test in the same room where they studied score higher than classmates tested in a different room. Which of the following best explains this?",
+      "options": [
+        "State-dependent memory",
+        "Testing effect",
+        "Source amnesia",
+        "Context-dependent memory"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. Better recall in the setting where learning occurred is context-dependent memory.",
+      "distractor_notes": {
+        "A": "State-dependent memory links recall to a person's internal state.",
+        "B": "The testing effect is improved memory from practicing retrieval.",
+        "C": "Source amnesia is forgetting where information was learned."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0512": {
+      "id": "dq-0512",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.8",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "2.8.B",
+      "ek": [
+        "2.8.B.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A 10-year-old child performs as well as the average 12-year-old on an intelligence test. Using the original formula for IQ, which of the following is the child's IQ?",
+      "options": [
+        "83",
+        "120",
+        "150",
+        "200"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. IQ is mental age divided by chronological age times 100, so 12 divided by 10 times 100 is 120.",
+      "distractor_notes": {
+        "A": "This divides chronological age by mental age, which reverses the formula.",
+        "C": "This would require a mental age of 15.",
+        "D": "This would require a mental age of 20."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0513": {
+      "id": "dq-0513",
+      "status": "published",
+      "unit": "Unit 2",
+      "topic": "2.8",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "2.8.B",
+      "ek": [
+        "2.8.B.2.ii"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A company finds that applicants' scores on its aptitude test strongly predict their job performance one year later. Which of the following psychometric principles does this support?",
+      "options": [
+        "Test-retest reliability",
+        "Split-half reliability",
+        "Predictive validity",
+        "Standardization"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Scores that forecast a later outcome show predictive validity.",
+      "distractor_notes": {
+        "A": "Test-retest reliability compares scores from two administrations.",
+        "B": "Split-half reliability compares scores on two halves of one test.",
+        "D": "Standardization is using uniform procedures and norms."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0514": {
+      "id": "dq-0514",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.8",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "2.B",
+      "lo": "3.8.A",
+      "ek": [
+        "3.8.A.5"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0020",
+      "stimulus_id": "stim-0020",
+      "figure_ids": [
+        "fig-0023"
+      ],
+      "question": "Which of the following was the dependent variable in this study?",
+      "options": [
+        "The training reinforcement schedule",
+        "The random assignment of the rats",
+        "The size of each food pellet",
+        "Lever presses after pellets stopped"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. The researcher measured lever presses after pellets stopped, so that is the dependent variable.",
+      "distractor_notes": {
+        "A": "This is the independent variable, which the researcher assigned.",
+        "B": "Random assignment is a procedure, not a variable that was measured.",
+        "C": "Pellet size was not varied or measured."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0515": {
+      "id": "dq-0515",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.8",
+      "topic_secondary": [
+        "0.5"
+      ],
+      "skill": "3.C",
+      "lo": "3.8.A",
+      "ek": [
+        "3.8.A.5"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0020",
+      "stimulus_id": "stim-0020",
+      "figure_ids": [
+        "fig-0023"
+      ],
+      "question": "According to the graph, how many more lever presses did the mean of the varied-schedule group make than the mean of the every-press group?",
+      "options": [
+        "12",
+        "29",
+        "41",
+        "53"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. The means were 41 and 12, a difference of 29 presses.",
+      "distractor_notes": {
+        "A": "12 is the mean of the every-press group, not the difference.",
+        "C": "41 is the mean of the varied-schedule group, not the difference.",
+        "D": "53 is the sum of the two means, not the difference."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0516": {
+      "id": "dq-0516",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.8",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "1.A",
+      "lo": "3.8.A",
+      "ek": [
+        "3.8.A.5.ii"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0020",
+      "stimulus_id": "stim-0020",
+      "figure_ids": [
+        "fig-0023"
+      ],
+      "question": "Which of the following reinforcement schedules did the rats in the varied-schedule group receive during training?",
+      "options": [
+        "Variable-ratio",
+        "Fixed-ratio",
+        "Variable-interval",
+        "Fixed-interval"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Reinforcement after an unpredictable number of responses is a variable-ratio schedule.",
+      "distractor_notes": {
+        "B": "A fixed ratio rewards after a set number of responses.",
+        "C": "A variable interval rewards the first response after unpredictable time.",
+        "D": "A fixed interval rewards the first response after a set time."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0517": {
+      "id": "dq-0517",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.2",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "2.A",
+      "lo": "3.1.B",
+      "ek": [
+        "3.1.B.1"
+      ],
+      "format": "standalone_visual",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [
+        "fig-0024"
+      ],
+      "question": "Researchers tested 30 adults in each of three age groups on the same day. The graph shows each group's mean reaction time. Which of the following research designs did they use?",
+      "options": [
+        "Longitudinal design",
+        "Experimental design",
+        "Cross-sectional design",
+        "Case study design"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Comparing different age groups at one time is a cross-sectional design.",
+      "distractor_notes": {
+        "A": "A longitudinal design follows the same people over time.",
+        "B": "The researchers did not assign people to conditions or manipulate a variable.",
+        "D": "A case study examines one person or group in depth."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0518": {
+      "id": "dq-0518",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.2",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "3.2.A",
+      "ek": [
+        "3.2.A.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A woman drinks heavily during her pregnancy, and her child is born with physical and cognitive problems. Which of the following terms best describes the alcohol in this example?",
+      "options": [
+        "Reflex",
+        "Schema",
+        "Imprint",
+        "Teratogen"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. A substance that harms prenatal development is a teratogen.",
+      "distractor_notes": {
+        "A": "A reflex is an automatic response, not a harmful substance.",
+        "B": "A schema is a mental framework for organizing information.",
+        "C": "Imprinting is attachment to the first object seen after birth."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0519": {
+      "id": "dq-0519",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.2",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "3.2.B",
+      "ek": [
+        "3.2.B.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A newborn turns her head and opens her mouth when her cheek is stroked. Which of the following best describes this response?",
+      "options": [
+        "Rooting reflex",
+        "Imprinting",
+        "Habituation",
+        "Object permanence"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Turning toward a touch on the cheek is the rooting reflex.",
+      "distractor_notes": {
+        "B": "Imprinting is following the first object seen after birth.",
+        "C": "Habituation is a diminished response to repeated stimulation.",
+        "D": "Object permanence is knowing objects exist when out of sight."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "recall",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0520": {
+      "id": "dq-0520",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.2",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "3.2.B",
+      "ek": [
+        "3.2.B.4"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "Newly hatched ducklings follow the first moving object they see, even when it is a person. Which of the following best describes this behavior?",
+      "options": [
+        "Habituation",
+        "Shaping",
+        "Imprinting",
+        "Latent learning"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Following the first object encountered after birth is imprinting.",
+      "distractor_notes": {
+        "A": "Habituation is a diminished response to repeated stimulation.",
+        "B": "Shaping rewards successive approximations of a behavior.",
+        "D": "Latent learning occurs without reinforcement and is not immediately evident."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0521": {
+      "id": "dq-0521",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.4",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "2.A",
+      "lo": "3.4.A",
+      "ek": [
+        "3.4.A.3"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A researcher meets many times with one man diagnosed with dementia and records in detail how his thinking has changed. Which of the following research methods is the researcher using?",
+      "options": [
+        "Experiment",
+        "Case study",
+        "Survey",
+        "Naturalistic observation"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. An in-depth study of a single individual is a case study.",
+      "distractor_notes": {
+        "A": "The researcher did not manipulate any variable.",
+        "C": "A survey collects answers from many people, not one.",
+        "D": "The researcher interviewed the man instead of observing him unseen."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0522": {
+      "id": "dq-0522",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.4",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "3.4.A",
+      "ek": [
+        "3.4.A.1.ii"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "After watching juice poured from a short, wide glass into a tall, thin glass, a 4-year-old says the tall glass now holds more juice. Which of the following Piagetian stages best fits this child?",
+      "options": [
+        "Sensorimotor stage",
+        "Concrete operational stage",
+        "Formal operational stage",
+        "Preoperational stage"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. Failing to understand conservation is typical of the preoperational stage.",
+      "distractor_notes": {
+        "A": "This stage involves learning through senses and actions in infancy.",
+        "B": "Children in this stage can understand conservation.",
+        "C": "This stage involves abstract and hypothetical thinking."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0523": {
+      "id": "dq-0523",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.5",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "3.5.B",
+      "ek": [
+        "3.5.B.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A toddler learning to speak says \"goed\" and \"mouses\" instead of \"went\" and \"mice.\" Which of the following best explains these errors?",
+      "options": [
+        "Overgeneralization",
+        "Babbling",
+        "Telegraphic speech",
+        "Cooing"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Applying a language rule to words that are exceptions is overgeneralization.",
+      "distractor_notes": {
+        "B": "Babbling is repeating sounds before real words appear.",
+        "C": "Telegraphic speech uses short sentences of key words.",
+        "D": "Cooing is making vowel sounds in early infancy."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0524": {
+      "id": "dq-0524",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.6",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "3.6.A",
+      "ek": [
+        "3.6.A.3"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A toddler plays happily while her father is nearby, cries when he leaves the room and is quickly comforted when he returns. Which of the following attachment styles does she show?",
+      "options": [
+        "Avoidant attachment",
+        "Anxious attachment",
+        "Secure attachment",
+        "Disorganized attachment"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Distress at separation and quick comfort on return show secure attachment.",
+      "distractor_notes": {
+        "A": "Avoidant children show little distress when the caregiver leaves.",
+        "B": "Anxious children are hard to comfort when the caregiver returns.",
+        "D": "Disorganized children show inconsistent, confused behavior."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0525": {
+      "id": "dq-0525",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.7",
+      "topic_secondary": [
+        "0.5"
+      ],
+      "skill": "3.B",
+      "lo": "3.7.A",
+      "ek": [
+        "3.7.A.2.i"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A researcher paired a tone with a puff of air to the eye of five rabbits. The number of pairings needed before each rabbit blinked to the tone alone was 6, 8, 10, 10 and 26. Which of the following is the range of these numbers?",
+      "options": [
+        "10",
+        "12",
+        "16",
+        "20"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. The range is the highest value minus the lowest, so 26 minus 6 is 20.",
+      "distractor_notes": {
+        "A": "10 is both the median and the mode.",
+        "B": "12 is the mean.",
+        "C": "16 is the difference between 26 and 10, not the range."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0526": {
+      "id": "dq-0526",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.7",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "3.7.A.4",
+      "ek": [
+        "3.7.A.4"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A man eats shrimp and is violently ill hours later from a stomach virus. Now the sight of shrimp makes him nauseated. Which of the following is the conditioned stimulus in this example?",
+      "options": [
+        "The sight of shrimp",
+        "The illness caused by the virus",
+        "The nausea felt at the sight of shrimp",
+        "The nausea felt during the illness"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Shrimp was neutral until paired with illness, so it is now the conditioned stimulus.",
+      "distractor_notes": {
+        "B": "This is the unconditioned stimulus.",
+        "C": "This is the conditioned response.",
+        "D": "This is the unconditioned response."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0527": {
+      "id": "dq-0527",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.9",
+      "topic_secondary": [
+        "0.4"
+      ],
+      "skill": "2.D",
+      "lo": "3.9.A",
+      "ek": [
+        "3.9.A.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "Researchers show 5-year-olds a film of an adult acting aggressively and then observe the children at play. Parents gave permission, but afterward the children go home without anyone explaining the study. Which of the following ethical guidelines did the researchers most clearly fail to follow?",
+      "options": [
+        "Participants must be randomly assigned to groups",
+        "Participants must be debriefed after the study",
+        "Participants must be paid for taking part",
+        "Participants must be told the hypothesis beforehand"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. Participants must be told about the study's purpose afterward, and these children never were.",
+      "distractor_notes": {
+        "A": "Random assignment is a design feature, not an ethical guideline.",
+        "C": "Payment is not a standard ethical requirement.",
+        "D": "Telling the hypothesis in advance is not required."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0528": {
+      "id": "dq-0528",
+      "status": "published",
+      "unit": "Unit 3",
+      "topic": "3.9",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "3.9.B",
+      "ek": [
+        "3.9.B.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A rat explores a maze for days with no reward. When food is finally placed at the end, the rat runs the maze quickly with few errors. Which of the following best explains this?",
+      "options": [
+        "Insight learning",
+        "Shaping",
+        "Latent learning",
+        "Observational learning"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Learning that shows only once a reward is offered is latent learning.",
+      "distractor_notes": {
+        "A": "Insight is a sudden solution without prior exploration.",
+        "B": "Shaping rewards successive approximations of a behavior.",
+        "D": "Observational learning is learning by watching a model."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-28",
+      "exam_form": "full-1"
+    },
+    "dq-0529": {
+      "id": "dq-0529",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.3",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "2.C",
+      "lo": "4.3.B",
+      "ek": [
+        "4.3.B.2"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0021",
+      "stimulus_id": "stim-0021",
+      "figure_ids": [
+        "fig-0025"
+      ],
+      "question": "Which of the following is a limitation of the method the psychologist used to measure effort?",
+      "options": [
+        "Self-reports may be inaccurate",
+        "Effort was rated on a numerical scale",
+        "Each employee worked on only one team project",
+        "The survey included too many employees"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Self-reports can be inaccurate, which limits how well the ratings reflect actual effort.",
+      "distractor_notes": {
+        "B": "A numerical rating scale is a common way to measure effort.",
+        "C": "Using one project per employee does not make the ratings inaccurate.",
+        "D": "A larger sample is generally a strength, not a limitation."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0530": {
+      "id": "dq-0530",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.3",
+      "topic_secondary": [
+        "0.5"
+      ],
+      "skill": "3.C",
+      "lo": "4.3.B",
+      "ek": [
+        "4.3.B.2"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0021",
+      "stimulus_id": "stim-0021",
+      "figure_ids": [
+        "fig-0025"
+      ],
+      "question": "According to the graph, how many points lower was the mean effort rating of employees on teams of 20 than of employees on teams of 2?",
+      "options": [
+        "3",
+        "5",
+        "8",
+        "11"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. The means were 8 and 3, a difference of 5 points.",
+      "distractor_notes": {
+        "A": "3 is the mean rating for teams of 20, not the difference.",
+        "C": "8 is the mean rating for teams of 2, not the difference.",
+        "D": "11 is the sum of the two means, not the difference."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0531": {
+      "id": "dq-0531",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.3",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "1.A",
+      "lo": "4.3.B",
+      "ek": [
+        "4.3.B.2"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0021",
+      "stimulus_id": "stim-0021",
+      "figure_ids": [
+        "fig-0025"
+      ],
+      "question": "Which of the following concepts best explains the pattern shown in the graph?",
+      "options": [
+        "Social facilitation",
+        "Deindividuation",
+        "Group polarization",
+        "Social loafing"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. Putting in less effort when working in a group is social loafing.",
+      "distractor_notes": {
+        "A": "Social facilitation is improved performance in front of others.",
+        "B": "Deindividuation is loss of self-awareness in a group.",
+        "C": "Group polarization is a group's shift toward a more extreme view."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0532": {
+      "id": "dq-0532",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.1",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "4.1.A",
+      "ek": [
+        "4.1.A.3"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A student sees a classmate arrive late to class and concludes that he is lazy. She does not consider that his bus broke down. Which of the following best explains her conclusion?",
+      "options": [
+        "Self-serving bias",
+        "Mere exposure effect",
+        "Fundamental attribution error",
+        "Just-world phenomenon"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Overestimating personality and underestimating the situation when explaining others' behavior is the fundamental attribution error.",
+      "distractor_notes": {
+        "A": "Self-serving bias is explaining one's own outcomes in a favorable way.",
+        "B": "The mere exposure effect is liking something more after repeated exposure.",
+        "D": "The just-world phenomenon is believing people get what they deserve."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0533": {
+      "id": "dq-0533",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.1",
+      "topic_secondary": [
+        "0.1"
+      ],
+      "skill": "1.B",
+      "lo": "4.1.A",
+      "ek": [
+        "4.1.A.3"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A student who earns an A on a test says it shows how smart she is. After a D on the next test, she says the questions were unfair. Which of the following cognitive biases does this best illustrate?",
+      "options": [
+        "Self-serving bias",
+        "Hindsight bias",
+        "Overconfidence",
+        "Actor-observer bias"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Crediting success to oneself and blaming failure on circumstances is self-serving bias.",
+      "distractor_notes": {
+        "B": "Hindsight bias is believing an outcome was predictable after it happened.",
+        "C": "Overconfidence is being more certain than the evidence justifies.",
+        "D": "Actor-observer bias contrasts explanations of one's own and others' behavior."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0534": {
+      "id": "dq-0534",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.1",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "4.1.A",
+      "ek": [
+        "4.1.A.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "After failing a quiz, a student thinks, \"I'm just stupid, I'll never be good at anything, and it will always be this way.\" Which of the following best describes this way of explaining events?",
+      "options": [
+        "Optimistic explanatory style",
+        "Internal locus of control",
+        "Downward social comparison",
+        "Pessimistic explanatory style"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. Explaining bad events as permanent and global reflects a pessimistic explanatory style.",
+      "distractor_notes": {
+        "A": "Optimistic style explains bad events as temporary and limited.",
+        "B": "Locus of control is about believing one controls outcomes.",
+        "C": "Downward comparison is judging oneself against those who are worse off."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0535": {
+      "id": "dq-0535",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.2",
+      "topic_secondary": [],
+      "skill": "3.B",
+      "lo": "4.2.B",
+      "ek": [
+        "4.2.B.2"
+      ],
+      "format": "standalone_visual",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [
+        "fig-0026"
+      ],
+      "question": "Five students were paid $1 to tell the next participant that a boring task was fun. Afterward, each rated how much he or she enjoyed the task. The graph shows the ratings. Which of the following is the mean rating?",
+      "options": [
+        "5",
+        "6",
+        "8",
+        "30"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. The ratings sum to 30, and 30 divided by 5 students is a mean of 6.",
+      "distractor_notes": {
+        "A": "5 is the range of the ratings.",
+        "C": "8 is the mode of the ratings.",
+        "D": "30 is the sum of the ratings."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0536": {
+      "id": "dq-0536",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.2",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "4.2.A",
+      "ek": [
+        "4.2.A.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A student describes the students at a rival school as all being alike, yet describes her own classmates as a diverse mix of individuals. Which of the following best explains her view?",
+      "options": [
+        "Ingroup bias",
+        "False consensus effect",
+        "Out-group homogeneity bias",
+        "Just-world phenomenon"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Seeing members of another group as more alike than members of one's own group is out-group homogeneity bias.",
+      "distractor_notes": {
+        "A": "Ingroup bias is favoring members of one's own group.",
+        "B": "The false consensus effect is overestimating how much others agree with us.",
+        "D": "The just-world phenomenon is believing people get what they deserve."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0537": {
+      "id": "dq-0537",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.3",
+      "topic_secondary": [
+        "0.4"
+      ],
+      "skill": "2.D",
+      "lo": "4.3.A",
+      "ek": [
+        "4.3.A.5"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "Researchers tell participants they may leave at any time. When one participant says he wants to stop, the experimenter replies, \"You have no choice, you must continue.\" Which of the following ethical guidelines did the researchers most clearly violate?",
+      "options": [
+        "Participants may leave at any time",
+        "Participants must be selected randomly",
+        "Participants must be told the study's results first",
+        "Participants must be paid for their time"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Participants have the right to withdraw at any time, and this participant was refused.",
+      "distractor_notes": {
+        "B": "Random selection is a sampling method, not an ethical guideline.",
+        "C": "Results are shared after a study, not before.",
+        "D": "Payment is not a standard ethical requirement."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0538": {
+      "id": "dq-0538",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.3",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "4.3.B",
+      "ek": [
+        "4.3.B.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A woman collapses in a crowded plaza, but no one helps. Each person assumes that someone else will take care of it. Which of the following best explains the lack of help?",
+      "options": [
+        "Social facilitation",
+        "Groupthink",
+        "Group polarization",
+        "Diffusion of responsibility"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. Feeling less personally responsible when others are present is diffusion of responsibility.",
+      "distractor_notes": {
+        "A": "Social facilitation is improved performance in front of others.",
+        "B": "Groupthink is a group's desire for harmony overriding critical thinking.",
+        "C": "Group polarization is a group's shift toward a more extreme view."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0539": {
+      "id": "dq-0539",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.3",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "4.3.A",
+      "ek": [
+        "4.3.A.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "At a new school, a student sees that all her classmates wear the same brand of shoes. She buys the shoes to avoid standing out, though she does not like them. Which of the following best explains her behavior?",
+      "options": [
+        "Informational social influence",
+        "Normative social influence",
+        "Foot-in-the-door technique",
+        "Door-in-the-face technique"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. Conforming to be accepted by a group is normative social influence.",
+      "distractor_notes": {
+        "A": "Informational influence is following others because they seem to know best.",
+        "C": "This technique follows a small request with a larger one.",
+        "D": "This technique follows a large request with a smaller one."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0540": {
+      "id": "dq-0540",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.4",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "4.4.A",
+      "ek": [
+        "4.4.A.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A man furious at his boss says nothing at work but yells at his dog when he gets home. Which of the following ego defense mechanisms does this best illustrate?",
+      "options": [
+        "Projection",
+        "Repression",
+        "Displacement",
+        "Reaction formation"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Redirecting an emotion from its source to a safer target is displacement.",
+      "distractor_notes": {
+        "A": "Projection is attributing one's own feelings to others.",
+        "B": "Repression is pushing threatening thoughts out of awareness.",
+        "D": "Reaction formation is acting opposite to one's true feelings."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0541": {
+      "id": "dq-0541",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.5",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "2.A",
+      "lo": "4.5.A",
+      "ek": [
+        "4.5.A.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "Researchers randomly assign 60 students to receive either positive feedback or no feedback about their ability on a puzzle. They then measure each student's confidence about solving a harder puzzle. Which of the following research methods did the researchers use?",
+      "options": [
+        "Correlational research",
+        "Experimental research",
+        "Case study",
+        "Survey research"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. Random assignment to conditions with a manipulated variable is experimental research.",
+      "distractor_notes": {
+        "A": "No existing relationship between measured variables was analyzed.",
+        "C": "A case study examines one individual or group in depth.",
+        "D": "The researchers manipulated feedback instead of only asking questions."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0542": {
+      "id": "dq-0542",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.5",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "4.5.A",
+      "ek": [
+        "4.5.A.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A student strongly believes she can master a difficult course, so she keeps studying even after early setbacks. Which of the following best describes her belief?",
+      "options": [
+        "Self-efficacy",
+        "External locus of control",
+        "Self-actualization",
+        "Conscientiousness"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Belief in one's ability to succeed at a task is self-efficacy.",
+      "distractor_notes": {
+        "B": "This is believing outcomes are controlled by outside forces.",
+        "C": "This is the drive to fulfill one's potential.",
+        "D": "This is a Big Five trait of being organized and dependable."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0543": {
+      "id": "dq-0543",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.6",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "2.B",
+      "lo": "4.6.B",
+      "ek": [
+        "4.6.B.1.ii"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A researcher wants to test whether a large plate makes people serve themselves more food. All 40 volunteers use a large plate, and she measures how much each serves. Which of the following would best improve this design?",
+      "options": [
+        "Tell volunteers the hypothesis beforehand",
+        "Include only volunteers who skipped lunch",
+        "Measure the food after volunteers finish eating",
+        "Add a comparison group using a small plate"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. Without a comparison condition, the researcher cannot tell whether plate size changed how much food was served.",
+      "distractor_notes": {
+        "A": "Telling the hypothesis could bias the volunteers' behavior.",
+        "B": "This restricts the sample but does not add a comparison.",
+        "C": "This changes the measurement but does not add a comparison."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0544": {
+      "id": "dq-0544",
+      "status": "published",
+      "unit": "Unit 4",
+      "topic": "4.7",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "4.7.A",
+      "ek": [
+        "4.7.A.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A woman holds a pencil between her teeth, which forces her face into a smile, and then rates cartoons as funnier than do people who hold the pencil with their lips. Which of the following best explains her ratings?",
+      "options": [
+        "Display rules",
+        "Broaden-and-build theory",
+        "Facial-feedback hypothesis",
+        "Universal emotions"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Facial expressions can influence the emotion a person feels, which is the facial-feedback hypothesis.",
+      "distractor_notes": {
+        "A": "Display rules are cultural norms about showing emotions.",
+        "B": "This theory says positive emotions expand attention and resources.",
+        "D": "Universal emotions are expressed and recognized across cultures."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0545": {
+      "id": "dq-0545",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.1",
+      "topic_secondary": [
+        "0.4"
+      ],
+      "skill": "2.D",
+      "lo": "5.1.B",
+      "ek": [
+        "5.1.B.1"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0022",
+      "stimulus_id": "stim-0022",
+      "figure_ids": [],
+      "question": "Which of the following ethical guidelines did the psychologist most clearly fail to follow?",
+      "options": [
+        "Participants must be debriefed afterward",
+        "Participants must be paid for their time",
+        "Participants must be assigned to groups at random",
+        "Participants' results must be kept confidential"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. Posting names with blood pressure readings exposed private information, which violates confidentiality.",
+      "distractor_notes": {
+        "A": "She explained the purpose after the study, so this was followed.",
+        "B": "Payment is not a standard ethical requirement.",
+        "C": "Random assignment is a design feature, not an ethical guideline."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0546": {
+      "id": "dq-0546",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.1",
+      "topic_secondary": [
+        "0.5"
+      ],
+      "skill": "3.B",
+      "lo": "5.1.B",
+      "ek": [
+        "5.1.B.1"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0022",
+      "stimulus_id": "stim-0022",
+      "figure_ids": [],
+      "question": "Which of the following is the range of the five systolic blood pressure readings?",
+      "options": [
+        "50",
+        "125",
+        "128",
+        "160"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. The range is the highest reading minus the lowest, so 160 minus 110 is 50.",
+      "distractor_notes": {
+        "B": "125 is both the median and the mode of the readings.",
+        "C": "128 is the mean of the readings.",
+        "D": "160 is the highest reading, not the range."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0547": {
+      "id": "dq-0547",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.1",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "1.A",
+      "lo": "5.1.C",
+      "ek": [
+        "5.1.C.1"
+      ],
+      "format": "set",
+      "skill_focused": true,
+      "setid": "set-0022",
+      "stimulus_id": "stim-0022",
+      "figure_ids": [],
+      "question": "Which of the following stages of the general adaptation syndrome best describes the volunteers' pounding hearts and sweaty palms when they were first told about the speech?",
+      "options": [
+        "Resistance phase",
+        "Alarm reaction",
+        "Exhaustion phase",
+        "Tend-and-befriend"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. The initial fight-flight-freeze reaction to a stressor is the alarm reaction.",
+      "distractor_notes": {
+        "A": "The resistance phase is when the person confronts the stressor.",
+        "C": "The exhaustion phase occurs when resources are spent.",
+        "D": "Tend-and-befriend is a way of reacting by seeking connection."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0548": {
+      "id": "dq-0548",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.1",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "5.1.D",
+      "ek": [
+        "5.1.D.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "Overwhelmed by final exams, a student makes a detailed study schedule and visits a tutor each week. Which of the following best describes her way of coping?",
+      "options": [
+        "Emotion-focused coping",
+        "Exhaustion phase",
+        "Distress",
+        "Problem-focused coping"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. Working to solve the source of stress is problem-focused coping.",
+      "distractor_notes": {
+        "A": "Emotion-focused coping manages emotional reactions instead of solving the problem.",
+        "B": "The exhaustion phase is when resources are spent, not a coping method.",
+        "C": "Distress is a debilitating way of experiencing stress."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0549": {
+      "id": "dq-0549",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.2",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "2.B",
+      "lo": "5.2.B",
+      "ek": [
+        "5.2.B.2"
+      ],
+      "format": "standalone_visual",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [
+        "fig-0027"
+      ],
+      "question": "Eighty volunteers chose whether to join a signature-strengths exercise group or a control activity group. The graph shows each group's mean happiness score over time. Which of the following is the most serious flaw in this design?",
+      "options": [
+        "The control group did not change over time",
+        "Happiness was measured more than once",
+        "Groups differed before the intervention began",
+        "Both groups had the same number of volunteers"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. The groups started at different happiness levels, so volunteers who chose their groups may have differed from the start.",
+      "distractor_notes": {
+        "A": "A stable control group is expected.",
+        "B": "Repeated measurement is a strength of the design.",
+        "D": "Equal group sizes are not a flaw."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0550": {
+      "id": "dq-0550",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.3",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "5.3.B",
+      "ek": [
+        "5.3.B.5"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A psychologist explains a woman's panic attacks as the result of her catastrophic interpretation of normal changes in her heartbeat. Which of the following perspectives does this explanation reflect?",
+      "options": [
+        "Cognitive perspective",
+        "Behavioral perspective",
+        "Evolutionary perspective",
+        "Psychodynamic perspective"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Explaining a disorder through maladaptive thoughts reflects the cognitive perspective.",
+      "distractor_notes": {
+        "B": "The behavioral perspective focuses on learned associations.",
+        "C": "The evolutionary perspective focuses on survival-related behavior.",
+        "D": "The psychodynamic perspective focuses on unconscious conflict."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0551": {
+      "id": "dq-0551",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.3",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "5.3.C",
+      "ek": [
+        "5.3.C.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A man with a family history of schizophrenia develops the disorder only after a series of severe life stressors. Which of the following models best explains this?",
+      "options": [
+        "Eclectic approach",
+        "Diathesis-stress model",
+        "Dopamine hypothesis",
+        "Deinstitutionalization"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. Genetic vulnerability combined with stressful experiences is the diathesis-stress model.",
+      "distractor_notes": {
+        "A": "The eclectic approach uses more than one perspective in treatment.",
+        "C": "The dopamine hypothesis links symptoms to dopamine activity.",
+        "D": "Deinstitutionalization is the release of patients from hospitals."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0552": {
+      "id": "dq-0552",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.3",
+      "topic_secondary": [
+        "0.1"
+      ],
+      "skill": "1.B",
+      "lo": "5.3.A",
+      "ek": [
+        "5.3.A.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "In one community, speaking to deceased relatives is an accepted religious practice. A visiting clinician unfamiliar with the culture diagnoses a woman from that community with a disorder for doing so. Which of the following criteria for identifying disorders did the clinician most likely misapply?",
+      "options": [
+        "Level of dysfunction",
+        "Perception of distress",
+        "Age of onset",
+        "Deviation from the social norm"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. What counts as a deviation depends on cultural norms, so judging it without cultural knowledge leads to error.",
+      "distractor_notes": {
+        "A": "Her daily functioning was not described as impaired.",
+        "B": "No distress by the woman was described.",
+        "C": "Age of onset is not a criterion for identifying a disorder."
+      },
+      "difficulty": "hard",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0553": {
+      "id": "dq-0553",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.3",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "5.3.C",
+      "ek": [
+        "5.3.C.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "To understand a client's depression, a psychologist considers the client's genetic risk, her thinking patterns and her family and cultural circumstances. Which of the following models is the psychologist using?",
+      "options": [
+        "Biopsychosocial model",
+        "Diathesis-stress model",
+        "Dopamine hypothesis",
+        "Behavioral perspective"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Combining biological, psychological and sociocultural factors is the biopsychosocial model.",
+      "distractor_notes": {
+        "B": "This model combines genetic vulnerability with stress.",
+        "C": "This hypothesis links symptoms to dopamine activity.",
+        "D": "This perspective focuses on learned associations."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0554": {
+      "id": "dq-0554",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.4",
+      "topic_secondary": [
+        "0.5"
+      ],
+      "skill": "3.A",
+      "lo": "5.4.B",
+      "ek": [
+        "5.4.B.2"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "In a study, brain scans of people with schizophrenia showed higher activity of a certain neurotransmitter than scans of people without the disorder. After the participants were given drugs that block the receptors for this neurotransmitter, their hallucinations decreased. Which of the following do these results most directly support?",
+      "options": [
+        "The diathesis-stress model",
+        "The biopsychosocial model",
+        "The dopamine hypothesis",
+        "The cognitive triad"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Higher dopamine activity and symptom relief from blocking dopamine support the dopamine hypothesis.",
+      "distractor_notes": {
+        "A": "This model combines genetic vulnerability with stress.",
+        "B": "This model combines biological, psychological and social factors.",
+        "D": "The cognitive triad is negative thoughts about self, world and future."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "analysis",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0555": {
+      "id": "dq-0555",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.4",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "5.4.B",
+      "ek": [
+        "5.4.B.1.i"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A woman insists that government agents are tracking her through her microwave oven, even after being shown evidence that this is not true. Which of the following symptoms does this best illustrate?",
+      "options": [
+        "Hallucination",
+        "Delusion",
+        "Catatonia",
+        "Flat affect"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. A fixed false belief that persists despite evidence is a delusion.",
+      "distractor_notes": {
+        "A": "A hallucination is a false perception, not a false belief.",
+        "C": "Catatonia is disordered movement.",
+        "D": "Flat affect is a lack of emotional expression."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0556": {
+      "id": "dq-0556",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.4",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "5.4.E",
+      "ek": [
+        "5.4.E.1.iii"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A man has repeated, unexpected episodes of a racing heart, shortness of breath and overwhelming terror, and he constantly worries about having another one. Which of the following disorders best fits his symptoms?",
+      "options": [
+        "Social anxiety disorder",
+        "Generalized anxiety disorder",
+        "Specific phobia",
+        "Panic disorder"
+      ],
+      "answer": "D",
+      "explanation": "Correct: D. Unexpected, overwhelming attacks of fear describe panic disorder.",
+      "distractor_notes": {
+        "A": "This involves intense fear of being judged by others.",
+        "B": "This involves prolonged, nonspecific anxiety.",
+        "C": "This involves fear of a specific object or situation."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0557": {
+      "id": "dq-0557",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.4",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "5.4.D",
+      "ek": [
+        "5.4.D.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "For more than a week, a man has extreme energy, grandiose plans and little need for sleep. Months earlier, he had weeks of deep sadness. Which of the following disorders best fits his symptoms?",
+      "options": [
+        "Bipolar I disorder",
+        "Major depressive disorder",
+        "Persistent depressive disorder",
+        "Dissociative identity disorder"
+      ],
+      "answer": "A",
+      "explanation": "Correct: A. Alternating periods of mania and depression describe a bipolar disorder.",
+      "distractor_notes": {
+        "B": "This involves depression without periods of mania.",
+        "C": "This involves a long-lasting low mood without mania.",
+        "D": "This involves separate identities, not shifts in mood."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0558": {
+      "id": "dq-0558",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.5",
+      "topic_secondary": [
+        "0.3"
+      ],
+      "skill": "2.C",
+      "lo": "5.5.A",
+      "ek": [
+        "5.5.A.1"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": true,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A therapist reports that all 20 clients in her practice improved, and she concludes that her therapy works. Which of the following is the best criticism of her conclusion?",
+      "options": [
+        "A sample of 20 clients is too large to analyze",
+        "No comparison group of untreated clients",
+        "She measured improvement after therapy ended",
+        "Therapy cannot be studied scientifically"
+      ],
+      "answer": "B",
+      "explanation": "Correct: B. Without a comparison group, clients may have improved without the therapy.",
+      "distractor_notes": {
+        "A": "A sample of 20 is small, not too large.",
+        "C": "Measuring improvement after treatment is appropriate.",
+        "D": "Therapy can be studied using scientific methods."
+      },
+      "difficulty": "medium",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
+    },
+    "dq-0559": {
+      "id": "dq-0559",
+      "status": "published",
+      "unit": "Unit 5",
+      "topic": "5.5",
+      "topic_secondary": [],
+      "skill": "1.A",
+      "lo": "5.5.D",
+      "ek": [
+        "5.5.D.5"
+      ],
+      "format": "standalone_scenario",
+      "skill_focused": false,
+      "setid": null,
+      "stimulus_id": null,
+      "figure_ids": [],
+      "question": "A therapist listens carefully, reflects the client's feelings back to her and accepts her without judgment. Which of the following therapies is the therapist using?",
+      "options": [
+        "Systematic desensitization",
+        "Psychodynamic therapy",
+        "Person-centered therapy",
+        "Applied behavior analysis"
+      ],
+      "answer": "C",
+      "explanation": "Correct: C. Active listening and unconditional positive regard describe person-centered therapy.",
+      "distractor_notes": {
+        "A": "This therapy gradually exposes clients to feared stimuli.",
+        "B": "This therapy uses free association to uncover unconscious conflict.",
+        "D": "This therapy applies conditioning principles to change behavior."
+      },
+      "difficulty": "easy",
+      "cognitive_level": "application",
+      "image": null,
+      "context": null,
+      "supersedes": null,
+      "retired": false,
+      "created": "2026-11-28",
+      "reviewed_by": "SB",
+      "published": "2026-11-29",
+      "exam_form": "full-1"
     }
   },
   "tests": [
@@ -20485,6 +23815,312 @@
           }
         ]
       }
+    },
+    {
+      "test_id": "full-1-v1",
+      "name": "Practice Exam 1",
+      "type": "full",
+      "unit": null,
+      "version": 1,
+      "status": "published",
+      "time_limit_minutes": 90,
+      "reporting": {
+        "min_items_topic": 3,
+        "min_items_unit": 10,
+        "min_items_skill": 8
+      },
+      "items": [
+        {
+          "order": 1,
+          "qid": "dq-0551"
+        },
+        {
+          "order": 2,
+          "qid": "dq-0489"
+        },
+        {
+          "order": 3,
+          "qid": "dq-0532"
+        },
+        {
+          "order": 4,
+          "qid": "dq-0528"
+        },
+        {
+          "order": 5,
+          "qid": "dq-0558"
+        },
+        {
+          "order": 6,
+          "qid": "dq-0498"
+        },
+        {
+          "order": 7,
+          "set": "set-0022",
+          "stimulus_id": "stim-0022",
+          "qids": [
+            "dq-0545",
+            "dq-0546",
+            "dq-0547"
+          ]
+        },
+        {
+          "order": 8,
+          "qid": "dq-0535"
+        },
+        {
+          "order": 9,
+          "qid": "dq-0511"
+        },
+        {
+          "order": 10,
+          "qid": "dq-0555"
+        },
+        {
+          "order": 11,
+          "qid": "dq-0497"
+        },
+        {
+          "order": 12,
+          "qid": "dq-0533"
+        },
+        {
+          "order": 13,
+          "qid": "dq-0503"
+        },
+        {
+          "order": 14,
+          "qid": "dq-0544"
+        },
+        {
+          "order": 15,
+          "qid": "dq-0496"
+        },
+        {
+          "order": 16,
+          "qid": "dq-0522"
+        },
+        {
+          "order": 17,
+          "qid": "dq-0524"
+        },
+        {
+          "order": 18,
+          "qid": "dq-0507"
+        },
+        {
+          "order": 19,
+          "qid": "dq-0527"
+        },
+        {
+          "order": 20,
+          "set": "set-0018",
+          "stimulus_id": "stim-0018",
+          "qids": [
+            "dq-0485",
+            "dq-0486",
+            "dq-0487"
+          ]
+        },
+        {
+          "order": 21,
+          "qid": "dq-0537"
+        },
+        {
+          "order": 22,
+          "qid": "dq-0520"
+        },
+        {
+          "order": 23,
+          "qid": "dq-0549"
+        },
+        {
+          "order": 24,
+          "qid": "dq-0552"
+        },
+        {
+          "order": 25,
+          "qid": "dq-0513"
+        },
+        {
+          "order": 26,
+          "qid": "dq-0540"
+        },
+        {
+          "order": 27,
+          "qid": "dq-0491"
+        },
+        {
+          "order": 28,
+          "qid": "dq-0548"
+        },
+        {
+          "order": 29,
+          "qid": "dq-0505"
+        },
+        {
+          "order": 30,
+          "qid": "dq-0534"
+        },
+        {
+          "order": 31,
+          "qid": "dq-0492"
+        },
+        {
+          "order": 32,
+          "qid": "dq-0550"
+        },
+        {
+          "order": 33,
+          "set": "set-0019",
+          "stimulus_id": "stim-0019",
+          "qids": [
+            "dq-0499",
+            "dq-0500",
+            "dq-0501"
+          ]
+        },
+        {
+          "order": 34,
+          "qid": "dq-0559"
+        },
+        {
+          "order": 35,
+          "qid": "dq-0556"
+        },
+        {
+          "order": 36,
+          "qid": "dq-0521"
+        },
+        {
+          "order": 37,
+          "qid": "dq-0519"
+        },
+        {
+          "order": 38,
+          "qid": "dq-0490"
+        },
+        {
+          "order": 39,
+          "qid": "dq-0539"
+        },
+        {
+          "order": 40,
+          "qid": "dq-0518"
+        },
+        {
+          "order": 41,
+          "qid": "dq-0554"
+        },
+        {
+          "order": 42,
+          "qid": "dq-0538"
+        },
+        {
+          "order": 43,
+          "qid": "dq-0510"
+        },
+        {
+          "order": 44,
+          "qid": "dq-0541"
+        },
+        {
+          "order": 45,
+          "qid": "dq-0536"
+        },
+        {
+          "order": 46,
+          "set": "set-0020",
+          "stimulus_id": "stim-0020",
+          "qids": [
+            "dq-0514",
+            "dq-0515",
+            "dq-0516"
+          ]
+        },
+        {
+          "order": 47,
+          "qid": "dq-0543"
+        },
+        {
+          "order": 48,
+          "qid": "dq-0494"
+        },
+        {
+          "order": 49,
+          "qid": "dq-0504"
+        },
+        {
+          "order": 50,
+          "qid": "dq-0557"
+        },
+        {
+          "order": 51,
+          "qid": "dq-0512"
+        },
+        {
+          "order": 52,
+          "qid": "dq-0523"
+        },
+        {
+          "order": 53,
+          "qid": "dq-0525"
+        },
+        {
+          "order": 54,
+          "qid": "dq-0506"
+        },
+        {
+          "order": 55,
+          "qid": "dq-0502"
+        },
+        {
+          "order": 56,
+          "qid": "dq-0493"
+        },
+        {
+          "order": 57,
+          "qid": "dq-0509"
+        },
+        {
+          "order": 58,
+          "qid": "dq-0488"
+        },
+        {
+          "order": 59,
+          "set": "set-0021",
+          "stimulus_id": "stim-0021",
+          "qids": [
+            "dq-0529",
+            "dq-0530",
+            "dq-0531"
+          ]
+        },
+        {
+          "order": 60,
+          "qid": "dq-0526"
+        },
+        {
+          "order": 61,
+          "qid": "dq-0508"
+        },
+        {
+          "order": 62,
+          "qid": "dq-0542"
+        },
+        {
+          "order": 63,
+          "qid": "dq-0495"
+        },
+        {
+          "order": 64,
+          "qid": "dq-0517"
+        },
+        {
+          "order": 65,
+          "qid": "dq-0553"
+        }
+      ]
     }
   ]
 }
