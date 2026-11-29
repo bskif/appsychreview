@@ -212,6 +212,7 @@
             .filter(function (q) { return DX.isLive(ctx, q) && !q.retired; });
     }
     function slotMatch(q, slot) {
+        if (q.exam_form) { return false; } /* questions written for one practice exam are never drawn into other tests */
         var sf = slot.skill_focused === undefined ? false : slot.skill_focused;
         if (sf !== 'any' && !!q.skill_focused !== !!sf) { return false; }
         if (slot.topic) { return q.topic === slot.topic; }
