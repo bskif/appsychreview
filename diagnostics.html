@@ -65,48 +65,47 @@
     <header class="dx-hero">
         <div class="inner">
             <div class="dx-crumbs"><a href="/">Home</a> &nbsp;/&nbsp; <span>Diagnostic Tests</span></div>
-            <h1>Diagnostic Tests</h1>
-            <p class="dx-lede">AP-style multiple-choice practice that shows you where to spend your study time. Every question is original, and every answer comes with an explanation. Take a test, see which units, skills and topics need work, then follow a study plan built from your results.</p>
+            <h1>AP Psychology Diagnostic Tests</h1>
+            <p class="dx-lede">Original AP-style multiple-choice questions with an explanation for every answer. Take a test, see which units, skills and topics need work, then follow a study plan built from your results.</p>
         </div>
     </header>
 
     <main class="dx-main">
         <div id="dxNotices"></div>
 
-        <section class="dx-panel" aria-labelledby="how">
-            <h2 id="how">How it works</h2>
-            <div class="dx-steps">
-                <div class="dx-step"><span class="n">1</span><b>Take a test</b><span>Start with the unit you are studying. Four answer choices, just like the AP exam. Flag questions and come back to them.</span></div>
-                <div class="dx-step"><span class="n">2</span><b>See where you stand</b><span>Your results break down by unit, skill and topic, and say plainly when a topic has too few questions to judge.</span></div>
-                <div class="dx-step"><span class="n">3</span><b>Follow your study plan</b><span>Each priority area links to a study guide, flashcards, quiz questions and a game for that topic.</span></div>
-            </div>
-            <p class="dx-note">These tests cover the multiple-choice section only. Your progress and results are saved in this browser on this device, and nowhere else.</p>
+        <section class="dx-start" id="dxStart" aria-label="Where to start"></section>
+
+        <section class="dx-panel" aria-labelledby="unit-tests">
+            <h2 id="unit-tests">Practice a unit</h2>
+            <p class="dx-sub">Untimed by default, with an optional timer. Each attempt draws a fresh mix of questions.</p>
+            <div class="dx-urows" id="dxUnitGrid"><p class="dx-empty">Loading tests...</p></div>
+            <p class="dx-legend">Suggested times use the real exam pace of about 72 seconds per question. Many students finish sooner.</p>
         </section>
 
-        <section class="dx-panel" aria-labelledby="about">
-            <h2 id="about">About these tests</h2>
-            <p class="dx-sub">Built to match the real exam, so your results mean something.</p>
-            <ul class="plain">
+        <section class="dx-panel dx-mixed" id="dxQuickPanel" aria-labelledby="quick-test">
+            <div id="dxQuickGrid"></div>
+        </section>
+
+        <section class="dx-exams" id="dxFullPanel" aria-labelledby="full-tests">
+            <div class="dx-exams-intro">
+                <h2 id="full-tests">Practice exams</h2>
+                <p>Full 75-question exams with the same unit weighting and skill mix as the real multiple-choice section. The order is fixed, and each exam is best taken in one sitting.</p>
+            </div>
+            <div class="dx-exam-grid" id="dxFullGrid"></div>
+        </section>
+
+        <details class="dx-panel dx-about">
+            <summary>About these tests</summary>
+            <ul class="dx-about-list">
                 <li><b>Based on the CED.</b> These tests were created from the weighting in the AP Psychology Course and Exam Description (CED). The mix of units, topics and skills follows the emphasis the College Board places on each, so the questions you see reflect how much each area counts on the real exam.</li>
                 <li><b>Question types.</b> You will see stand-alone questions, scenario questions, and sets of questions that share a graph, table or study description, just like the multiple-choice section of the AP exam.</li>
                 <li><b>About the timing.</b> The suggested time is based on the time allowed on the actual AP exam, about 72 seconds per question. Individual unit tests may take you less time, depending on your pacing and how many questions you have to think hard about. Treat the time as a guide, not a goal.</li>
                 <li><b>Untimed is fine.</b> Every test can be taken untimed. If you are still learning a unit, start untimed, then try a timed test once you feel ready.</li>
+                <li><b>What is covered.</b> These tests cover the multiple-choice section only. Your progress and results are saved in this browser on this device, and nowhere else.</li>
             </ul>
-        </section>
+        </details>
 
-        <section class="dx-panel" aria-labelledby="unit-tests">
-            <h2 id="unit-tests">Unit diagnostics</h2>
-            <p class="dx-sub">One test per unit, drawn from a larger bank of questions so each attempt is a little different. Untimed by default, with an optional timer.</p>
-            <div class="dx-grid" id="dxUnitGrid"><p class="dx-empty">Loading tests...</p></div>
-        </section>
-
-        <section class="dx-panel" id="dxFullPanel" aria-labelledby="full-tests">
-            <h2 id="full-tests">Full practice exams and quick diagnostic</h2>
-            <p class="dx-sub">Two full 75-question practice exams with a fixed question order, plus a short 24-question check across all units. Full exams follow the structure of the real multiple-choice section and are best taken in one sitting.</p>
-            <div class="dx-grid" id="dxFullGrid"></div>
-        </section>
-
-        <section class="dx-panel" id="dxHistPanel" aria-labelledby="hist">
+        <section class="dx-panel" id="dxHistPanel" aria-labelledby="hist" hidden>
             <h2 id="hist">Your results</h2>
             <div id="dxHistory"></div>
         </section>
