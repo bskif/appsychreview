@@ -20,6 +20,7 @@
     var STORE = 'psychhub.dx.v1.';
     var K_HISTORY = STORE + 'history';
     var K_PROGRESS = STORE + 'progress.';
+    var K_PREF = STORE + 'pref.';
 
     DX.LETTERS = LETTERS;
     DX.UNIT_TITLES = {
@@ -143,6 +144,8 @@
         return allKeys().filter(function (k) { return k.indexOf(K_PROGRESS) === 0; })
             .map(function (k) { return jget(k); }).filter(Boolean);
     };
+    DX.getPref = function (name) { return jget(K_PREF + name); };
+    DX.setPref = function (name, val) { jset(K_PREF + name, val); };
     DX.clearAll = function () {
         allKeys().filter(function (k) { return k.indexOf(STORE) === 0; }).forEach(rawDel);
     };
