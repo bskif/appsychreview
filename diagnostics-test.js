@@ -321,7 +321,7 @@
         $('dxTestLede').textContent = n + ' questions, about ' + limit + ' minutes.' + (DX.isDraw(test) ? ' Every attempt draws a fresh mix of questions, favoring ones you have not seen.' : '');
         $('dxTimedLabel').textContent = '';
         $('dxTimedLabel').appendChild(document.createTextNode('Timed: ' + limit + ' minutes'));
-        $('dxTimedLabel').appendChild(h('small', { text: 'About 72 seconds per question, like the real exam. The timer pauses if you leave the page.' }));
+        $('dxTimedLabel').appendChild(h('small', { text: 'The time is based on the actual AP exam, about 72 seconds per question. Many students finish unit tests faster, depending on pacing. The timer pauses if you leave the page.' }));
         document.title = test.name + ' - Psych Review Hub';
     }
 
