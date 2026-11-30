@@ -133,6 +133,11 @@
         var p = h('div');
         var many = A.attempts.length > 1;
         p.appendChild(h('h2', { text: 'Where you stand' }));
+        p.appendChild(h('p', { class: 'dx-sub', text: 'Your results show where you have the most room to grow. Use the routine below, then work through the priority topics in order. Short, repeated practice beats one long session.' }));
+        p.appendChild(h('h3', { class: 'dx-group-title', text: 'A simple routine' }));
+        var ol = h('ol', { class: 'plain' });
+        ['Read the study guide for your top priority topic.', 'Drill it with flashcards, then the practice quiz.', 'Play a game to make the terms stick.', 'Come back for another diagnostic test in a week or two. Your results combine, so the picture gets more accurate each time.'].forEach(function (t) { ol.appendChild(h('li', { text: t })); });
+        p.appendChild(ol);
         var pri = DX.priorities(ctx, A);
         var lead;
         if (pri.length) {
@@ -270,10 +275,6 @@
             });
         }
 
-        p.appendChild(h('h3', { class: 'dx-group-title', text: 'A simple routine' }));
-        var ol = h('ol', { class: 'plain' });
-        ['Read the study guide for your top priority topic.', 'Drill it with flashcards, then the practice quiz.', 'Play a game to make the terms stick.', 'Come back for another diagnostic test in a week or two. Your results combine, so the picture gets more accurate each time.'].forEach(function (t) { ol.appendChild(h('li', { text: t })); });
-        p.appendChild(ol);
         return p;
     }
 
