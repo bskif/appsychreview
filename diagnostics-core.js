@@ -238,8 +238,12 @@
                 return ok ? { kind: 'set', setid: sid, stimulus_id: qs[0].stimulus_id, qs: qs } : null;
             }).filter(Boolean);
         }
-        return bank.filter(function (q) { return !q.setid && slotMatch(q, slot); })
-            .map(function (q) { return { kind: 'q', qs: [q] }; });
+        var anySkill = { topic: slot.topic, topics: slot.topics, unit: slot.unit, skill_focused: 'any' };
+        return bank.filter(function (q) {
+            if (!q.setid) { return slotMatch(q, slot); }
+            /* a content question that sits inside a research set can be used on its own, shown with its passage or graph */
+            return !!(slot.content_sets && q.content_in_set && slotMatch(q, anySkill));
+        }).map(function (q) { return { kind: 'q', qs: [q] }; });
     }
     function slotLabel(s) {
         var w = s.topic ? 'Topic ' + s.topic : (s.topics ? 'Topics ' + s.topics.join(', ') : (s.unit || 'Any topic'));
@@ -320,7 +324,9 @@
         var items = best.map(function (c, i) {
             return c.kind === 'set'
                 ? { order: i + 1, set: c.setid, stimulus_id: c.stimulus_id, qids: c.qs.map(function (q) { return q.id; }) }
-                : { order: i + 1, qid: c.qs[0].id };
+                : (c.qs[0].setid
+                    ? { order: i + 1, set: c.qs[0].setid, stimulus_id: c.qs[0].stimulus_id, qids: [c.qs[0].id] }
+                    : { order: i + 1, qid: c.qs[0].id });
         });
         return { items: items, penalty: bestPen };
     };
@@ -366,6 +372,98 @@
             ids.forEach(function (id) { qids.push(id); blockOf.push(blocks.length - 1); });
         });
         return { qids: qids, blocks: blocks, blockOf: blockOf };
+    };
+
+    /* ---------- custom tests (built in the browser from a topic list) ---------- */
+    DX.CUSTOM_MAX = 40;
+    DX.CUSTOM_LENGTHS = [10, 20, 30, 40];
+
+    /* How many unit-content questions each topic can supply to a custom test: stand-alone content questions,
+       plus content questions flagged content_in_set from research sets (research-skill questions are left out) */
+    DX.customCounts = function (ctx) {
+        var m = {};
+        liveBank(ctx).forEach(function (q) {
+            if (q.exam_form) { return; }
+            var usable = q.setid ? !!q.content_in_set : !q.skill_focused;
+            if (usable) { m[q.topic] = (m[q.topic] || 0) + 1; }
+        });
+        return m;
+    };
+
+    function hashStr(s) {
+        var x = 5381, i;
+        for (i = 0; i < s.length; i++) { x = ((x * 33) ^ s.charCodeAt(i)) >>> 0; }
+        return x.toString(36);
+    }
+
+    /* Read and check custom-test settings. Returns { ok, topics, n, name, timed, error } */
+    DX.parseCustom = function (ctx, topicsStr, nStr, nameStr, timedStr) {
+        var counts = DX.customCounts(ctx);
+        var seen = {}, topics = [];
+        String(topicsStr || '').split(',').forEach(function (t) {
+            t = t.trim();
+            if (/^\d\.\d{1,2}$/.test(t) && ctx.topics[t] && counts[t] > 0 && !seen[t]) { seen[t] = 1; topics.push(t); }
+        });
+        if (!topics.length) { return { ok: false, error: 'No valid topics were found in that link.' }; }
+        topics.sort(function (a, b) {
+            var x = a.split('.'), y = b.split('.');
+            return (parseInt(x[0], 10) - parseInt(y[0], 10)) || (parseInt(x[1], 10) - parseInt(y[1], 10));
+        });
+        var avail = topics.reduce(function (s, t) { return s + counts[t]; }, 0);
+        var max = Math.min(avail, DX.CUSTOM_MAX);
+        var n = parseInt(nStr, 10);
+        if (!(n > 0)) { n = Math.min(20, max); }
+        n = Math.max(1, Math.min(n, max));
+        var name = String(nameStr || '').replace(/[^A-Za-z0-9 ]/g, '').replace(/\s+/g, ' ').trim().slice(0, 40);
+        return { ok: true, topics: topics, n: n, name: name, timed: timedStr === '1', avail: avail };
+    };
+
+    /* Spread n questions over the topics in line with how often the AP exam covers them.
+       Every topic gets one when there is room; no topic is given more than it has. */
+    function allocate(ctx, topics, counts, n) {
+        var w = {}, total = 0, res = {};
+        topics.forEach(function (id) {
+            w[id] = Math.max(0.5, (ctx.weights[id] && ctx.weights[id].avg) || 1);
+            total += w[id];
+            res[id] = 0;
+        });
+        var given = 0;
+        if (n >= topics.length) { topics.forEach(function (id) { res[id] = 1; given++; }); }
+        while (given < n) {
+            var best = null, bestVal = -Infinity;
+            topics.forEach(function (id) {
+                if (res[id] >= counts[id]) { return; }
+                var v = n * w[id] / total - res[id] + Math.random() * 0.4;
+                if (v > bestVal) { bestVal = v; best = id; }
+            });
+            if (!best) { break; }
+            res[best]++; given++;
+        }
+        return res;
+    }
+
+    /* Make a test object the test page can run, shaped like a drawn test from the data file */
+    DX.customTest = function (ctx, spec) {
+        var counts = DX.customCounts(ctx);
+        var res = allocate(ctx, spec.topics, counts, spec.n);
+        var slots = [];
+        spec.topics.forEach(function (id) { if (res[id] > 0) { slots.push({ topic: id, count: res[id], skill_focused: false, content_sets: true }); } });
+        var key = spec.topics.join(',') + '|' + spec.n;
+        var label = spec.name || 'Custom Diagnostic';
+        return {
+            test_id: 'custom-' + hashStr(key), version: 'custom', name: label, type: 'custom', unit: null,
+            status: 'published', time_limit_minutes: Math.round(spec.n * 72 / 60),
+            recipe: { order: 'shuffle', slots: slots },
+            custom: { topics: spec.topics.slice(), n: spec.n, name: spec.name || '' }
+        };
+    };
+
+    /* Address of a custom test, relative to the current page (so it works with or without .html) */
+    DX.customHref = function (c, extra) {
+        var q = 'custom=' + c.topics.join(',') + '&n=' + encodeURIComponent(c.n);
+        if (c.name) { q += '&name=' + encodeURIComponent(c.name); }
+        if (c.timed) { q += '&timed=1'; }
+        return 'diagnostic-test?' + q + (extra || '');
     };
 
     /* ---------- content checks (the style guide, as code) ---------- */
