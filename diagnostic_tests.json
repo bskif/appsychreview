@@ -6006,7 +6006,8 @@
       "retired": false,
       "created": "2026-11-13",
       "reviewed_by": "SB",
-      "published": "2026-11-13"
+      "published": "2026-11-13",
+      "content_in_set": true
     },
     "dq-0128": {
       "id": "dq-0128",
@@ -6132,7 +6133,8 @@
       "retired": false,
       "created": "2026-11-13",
       "reviewed_by": "SB",
-      "published": "2026-11-13"
+      "published": "2026-11-13",
+      "content_in_set": true
     },
     "dq-0131": {
       "id": "dq-0131",
@@ -11676,7 +11678,8 @@
       "retired": false,
       "created": "2026-11-18",
       "reviewed_by": "SB",
-      "published": "2026-11-18"
+      "published": "2026-11-18",
+      "content_in_set": true
     },
     "dq-0271": {
       "id": "dq-0271",
@@ -11808,7 +11811,8 @@
       "retired": false,
       "created": "2026-11-18",
       "reviewed_by": "SB",
-      "published": "2026-11-18"
+      "published": "2026-11-18",
+      "content_in_set": true
     },
     "dq-0274": {
       "id": "dq-0274",
@@ -15352,7 +15356,8 @@
       "retired": false,
       "created": "2026-11-27",
       "reviewed_by": "SB",
-      "published": "2026-11-27"
+      "published": "2026-11-27",
+      "content_in_set": true
     },
     "dq-0362": {
       "id": "dq-0362",
@@ -15484,7 +15489,8 @@
       "retired": false,
       "created": "2026-11-27",
       "reviewed_by": "SB",
-      "published": "2026-11-27"
+      "published": "2026-11-27",
+      "content_in_set": true
     },
     "dq-0365": {
       "id": "dq-0365",
@@ -20080,7 +20086,8 @@
       "retired": false,
       "created": "2026-11-27",
       "reviewed_by": "SB",
-      "published": "2026-11-27"
+      "published": "2026-11-27",
+      "content_in_set": true
     },
     "dq-0479": {
       "id": "dq-0479",
@@ -27136,7 +27143,7 @@
             "count": 1
           },
           {
-            "skill_focused": true,
+            "skill_focused": "any",
             "kind": "set",
             "size": 3,
             "count": 1
