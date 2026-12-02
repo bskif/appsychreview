@@ -39,6 +39,7 @@
         return {
             testId: test.test_id, version: test.version, name: test.name, type: test.type, unit: test.unit || null,
             items: items, qids: flat.qids.slice(), answers: {}, flags: {}, crossed: {}, idx: 0,
+            custom: test.custom || null,
             startedAt: Date.now(), activeMs: 0, timed: !!timed, limitMin: test.time_limit_minutes || Math.round(flat.qids.length * 72 / 60),
             hideTimer: false
         };
@@ -275,7 +276,7 @@
             id: DX.newId(), testId: S.testId, version: S.version, name: S.name, type: S.type, unit: S.unit,
             items: S.items, qids: S.qids.slice(), answers: S.answers, flags: Object.keys(S.flags),
             startedAt: S.startedAt, submittedAt: Date.now(), activeMs: S.activeMs,
-            timed: S.timed, limitMin: S.limitMin, timedOut: !!timedOut
+            timed: S.timed, limitMin: S.limitMin, timedOut: !!timedOut, custom: S.custom || null
         };
         DX.saveAttempt(attempt);
         DX.dropProgress(S.testId);
@@ -362,12 +363,20 @@
     DX.load().then(function (ctxLoaded) {
         ctx = ctxLoaded;
         var id = DX.param('test');
-        test = id ? DX.findTest(ctx, id) : null;
+        var customParam = DX.param('custom');
+        var customBad = '';
+        if (customParam !== null) {
+            var spec = DX.parseCustom(ctx, customParam, DX.param('n'), DX.param('name'), DX.param('timed'));
+            if (spec.ok) { test = DX.customTest(ctx, spec); } else { customBad = spec.error; test = null; }
+        } else {
+            test = id ? DX.findTest(ctx, id) : null;
+        }
         if (!test || (!DX.testReady(ctx, test))) {
             $('dxTestTitle').textContent = 'Test not found';
-            $('dxTestLede').textContent = 'That test is not available yet.';
-            notify('warn', 'We could not find that test. Head back to the Diagnostic Tests page to pick one.');
-            $('dxNotices').firstChild.appendChild(h('a', { class: 'dx-btn solid', href: 'diagnostics', text: 'Diagnostic Tests' }));
+            $('dxTestLede').textContent = customParam !== null ? 'That custom test link did not work.' : 'That test is not available yet.';
+            notify('warn', customParam !== null ? (customBad || 'We could not build that custom test.') + ' Choose your topics again to make a new one.' : 'We could not find that test. Head back to the Diagnostic Tests page to pick one.');
+            if (customParam !== null) { $('dxNotices').firstChild.appendChild(h('a', { class: 'dx-btn solid', href: 'diagnostic-custom', text: 'Choose topics' })); }
+            $('dxNotices').firstChild.appendChild(h('a', { class: customParam !== null ? 'dx-btn outline' : 'dx-btn solid', href: 'diagnostics', text: 'Diagnostic Tests' }));
             if (test && preview && DX.isDraw(test)) {
                 var short = DX.poolReport(ctx, test).filter(function (r) { return r.have < r.need; });
                 if (short.length) {
@@ -377,6 +386,7 @@
             return;
         }
         drawNew();
+        if (test.custom && DX.param('timed') === '1') { var tr = document.querySelector('input[name="dxTimer"][value="on"]'); if (tr) { tr.checked = true; } }
         if (preview) { notify('warn', 'Preview mode: this test may include draft or reviewed questions that students cannot see.', true); }
         if (!DX.checkStorage()) { notify('warn', 'This browser is blocking saved data, so your progress will not be saved if you leave the page.', true); }
 
