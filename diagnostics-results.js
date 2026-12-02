@@ -118,7 +118,7 @@
         var printBtn = h('button', { type: 'button', class: 'dx-btn solid', text: 'Print or save as PDF' });
         printBtn.addEventListener('click', function () { window.print(); });
         actions.appendChild(printBtn);
-        actions.appendChild(h('a', { class: 'dx-btn outline', href: 'diagnostic-test?test=' + encodeURIComponent(attempt.testId) + previewSuffix, text: 'Take this test again' }));
+        actions.appendChild(h('a', { class: 'dx-btn outline', href: attempt.custom ? DX.customHref(attempt.custom, previewSuffix) : 'diagnostic-test?test=' + encodeURIComponent(attempt.testId) + previewSuffix, text: 'Take this test again' }));
         actions.appendChild(h('a', { class: 'dx-btn outline', href: 'diagnostics', text: 'All diagnostic tests' }));
 
         var ph = $('dxPrintHead');
