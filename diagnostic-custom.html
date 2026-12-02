@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Diagnostic - Psych Review Hub</title>
+    <meta name="description" content="Build your own AP Psychology diagnostic test. Choose the topics you have studied, pick a length, and get results by topic.">
+    <link rel="canonical" href="https://appsychreviewhub.com/diagnostic-custom">
+    <meta name="robots" content="index,follow">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6612537957463560" crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="topic.css">
+    <link rel="stylesheet" href="diagnostics.css">
+</head>
+<body class="dx">
+
+    <nav>
+        <div class="nav-brand"><a href="/">Psych Review Hub</a></div>
+        <label for="menu-toggle" class="menu-icon">&#9776;</label>
+        <input type="checkbox" id="menu-toggle">
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="psych-hub">Daily Puzzle</a></li>
+            <li class="dropdown">
+                <a href="#">Study Tools &#9662;</a>
+                <div class="dropdown-content">
+                    <a href="studyguide">Study Guides</a>
+                    <a href="glossary">Glossary</a>
+                    <a href="flashcards">Flashcards</a>
+                    <a href="quiz">Quiz</a>
+                    <a href="confusingpairs">Confusing Pairs</a>
+                    <a href="diagnostics">Diagnostic Tests</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a href="#">Games &#9662;</a>
+                <div class="dropdown-content">
+                    <a href="connectionsgame">Connections</a>
+                    <a href="boardgame">Psych Land</a>
+                    <a href="battleship">Cortex Commander</a>
+                    <a href="oddball">Oddball</a>
+                    <a href="wordsearch">Word Search</a>
+                    <a href="crossword">Crossword</a>
+                    <a href="quilt">Piece of Mind</a>
+                </div>
+            </li>
+            <li class="dropdown">
+                <a href="#">About &#9662;</a>
+                <div class="dropdown-content">
+                    <a href="about">About Me</a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWIai_5oQGUWz3LKioFxQZcebuN-tDsNkhRcqaMsBpWuHceQ/viewform?usp=header" target="_blank">Contact</a>
+                </div>
+            </li>
+            <li>
+                <a href="https://www.buymeacoffee.com/skifpsych" target="_blank" class="nav-bmc-btn">&#129380; Buy me a bubbl'r</a>
+            </li>
+        </ul>
+    </nav>
+
+    <header class="dx-hero">
+        <div class="inner">
+            <div class="dx-crumbs"><a href="/">Home</a> &nbsp;/&nbsp; <a href="diagnostics">Diagnostic Tests</a> &nbsp;/&nbsp; <span>Custom Diagnostic</span></div>
+            <h1>Custom Diagnostic</h1>
+            <p class="dx-lede">Choose the topics you want to practice, from one unit or across several. Pick how many questions you want, then start. You can also copy a link to this exact test, to save for later or send to a classmate.</p>
+            <p class="dx-lede dx-orline">Studying a whole semester or just part of a unit? <a href="#sets" id="dxToSets">Use one of our ready-made sets</a>.</p>
+        </div>
+    </header>
+
+    <main class="dx-main">
+        <div id="dxNotices"></div>
+        <div class="dx-build">
+            <div class="dx-leftcol">
+                <div id="dxUnits"><p class="dx-empty">Loading topics...</p></div>
+                <section class="dx-sets" id="sets" aria-labelledby="sets-title"></section>
+            </div>
+            <aside class="dx-sum" aria-label="Your custom test">
+                <h2>Your test</h2>
+                <div>
+                    <div class="dx-bigline"><span id="dxAvail" aria-live="polite">0</span><small>questions available</small></div>
+                    <p class="dx-help" id="dxTopicCount">No topics selected</p>
+                </div>
+                <div class="dx-field">
+                    <span id="dxLenLabel">Number of questions</span>
+                    <div class="dx-opts" id="dxLenOpts" role="group" aria-labelledby="dxLenLabel"></div>
+                    <p class="dx-help" id="dxLenHelp"></p>
+                </div>
+                <p class="dx-notice warn" id="dxThin" hidden></p>
+                <fieldset class="dx-field dx-fs">
+                    <legend>Timing</legend>
+                    <label class="dx-radio"><input type="radio" name="dxTm" value="off" checked> <span>Untimed <small>Take as long as you need.</small></span></label>
+                    <label class="dx-radio"><input type="radio" name="dxTm" value="on"> <span>Timed <small id="dxTmHelp"></small></span></label>
+                </fieldset>
+                <label class="dx-field" for="dxName"><span>Name this test (optional)</span>
+                    <input type="text" id="dxName" class="dx-input" maxlength="40" placeholder="Example: Memory review" autocomplete="off">
+                </label>
+                <div class="dx-sumbtns">
+                    <button type="button" class="dx-btn solid" id="dxGo">Start custom test</button>
+                    <button type="button" class="dx-btn quiet" id="dxCopy">Copy link to this test</button>
+                </div>
+                <div class="dx-linkrow" id="dxLinkRow" hidden><input type="text" id="dxLink" class="dx-input" readonly aria-label="Link to this test"></div>
+                <p class="dx-copied" id="dxCopied" aria-live="polite"></p>
+                <p class="dx-help">Questions are spread across your topics in line with how often the AP exam covers them. Your results are saved in this browser, as with every test.</p>
+            </aside>
+        </div>
+    </main>
+
+<footer>
+    <p style="margin-bottom: 15px;">Notice an issue or have a question? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWIai_5oQGUWz3LKioFxQZcebuN-tDsNkhRcqaMsBpWuHceQ/viewform?usp=header" target="_blank">Contact Me</a></p>
+
+    <p style="margin-bottom: 15px;">
+        <a href="privacy" style="color: #666; font-weight: normal; text-decoration: underline; margin-right: 15px;">Privacy Policy</a>
+        <a href="terms" style="color: #666; font-weight: normal; text-decoration: underline;">Terms of Use</a>
+    </p>
+
+    <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 15px;">
+        <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="skifpsych" data-color="#5F7FFF" data-emoji="&#129380;" data-font="Poppins" data-text="Buy me a bubbl'r" data-outline-color="#000000" data-font-color="#ffffff" data-coffee-color="#FFDD00"></script>
+
+        <a href="https://www.simpleanalytics.com?utm_source=appsychreviewhub.com&utm_content=badge" referrerpolicy="origin" target="_blank" style="display: inline-block;">
+            <picture>
+                <source srcset="https://simpleanalyticsbadges.com/appsychreviewhub.com?mode=dark&counter=false" media="(prefers-color-scheme: dark)" />
+                <img src="https://simpleanalyticsbadges.com/appsychreviewhub.com?mode=light&counter=false" alt="Simple Analytics badge" loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" />
+            </picture>
+        </a>
+    </div>
+</footer>
+
+    <script src="diagnostics-core.js"></script>
+    <script src="diagnostics-custom.js"></script>
+    <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+</body>
+</html>
