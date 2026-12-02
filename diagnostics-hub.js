@@ -151,6 +151,13 @@
         function recommend() {
             var inProg = progress.filter(function (p) { return ready.some(function (t) { return familyOf(t) === familyOf({ test_id: p.testId }); }); })
                 .sort(function (a, b) { return (b.savedAt || 0) - (a.savedAt || 0); })[0];
+            var inCustom = progress.filter(function (p) { return p.custom && p.qids; })
+                .sort(function (a, b) { return (b.savedAt || 0) - (a.savedAt || 0); })[0];
+            if (inCustom && (!inProg || (inCustom.savedAt || 0) > (inProg.savedAt || 0))) {
+                return { eyebrow: 'Pick up where you left off', title: 'Resume ' + (inCustom.name || 'your custom test'),
+                    why: 'You are on question ' + qNum(inCustom) + ' of ' + inCustom.qids.length + '. Your answers are saved.',
+                    primary: { label: 'Resume test', href: DX.customHref(inCustom.custom, previewSuffix) } };
+            }
             if (inProg) {
                 var t0 = ready.filter(function (t) { return familyOf(t) === familyOf({ test_id: inProg.testId }); })[0];
                 return { eyebrow: 'Pick up where you left off', title: 'Resume ' + (t0.type === 'unit' ? (ctx.unitTitles[t0.unit] || t0.name) : t0.name),
@@ -233,6 +240,7 @@
             topCard.appendChild(picker);
             pickGo = h('a', { class: 'dx-btn lite', href: '#', 'aria-disabled': 'true', text: 'Pick a unit to begin' });
             topCard.appendChild(h('div', { class: 'dx-btnrow' }, [pickGo]));
+            topCard.appendChild(h('p', { class: 'dx-altlink' }, [document.createTextNode('Studying only part of a unit? '), h('a', { href: 'diagnostic-custom' + (previewSuffix ? '?' + previewSuffix.slice(1) : ''), text: 'Build a custom test.' })]));
         }
         start.appendChild(topCard);
 
@@ -325,27 +333,35 @@
             syncPick();
         }
 
-        /* ---- quick diagnostic ---- */
+        /* ---- custom + quick diagnostic, side by side ---- */
+        var customBox = document.getElementById('dxCustomCard');
+        customBox.textContent = '';
+        customBox.appendChild(h('p', { class: 'dx-eyebrow', text: 'Build your own' }));
+        customBox.appendChild(h('h2', { id: 'custom-test', text: 'Custom Diagnostic' }));
+        customBox.appendChild(h('p', { text: 'Choose the topics you have studied, from one unit or several. Handy when your class covers a unit in parts.' }));
+        customBox.appendChild(h('ul', { class: 'dx-meta' }, [h('li', { text: 'You pick the topics' }), h('li', { text: '10 to 40 questions' })]));
+        customBox.appendChild(h('span', { class: 'dx-sp' }));
+        customBox.appendChild(h('a', { class: 'dx-btn solid', href: 'diagnostic-custom' + (previewSuffix ? '?' + previewSuffix.slice(1) : ''), text: 'Choose topics' }));
+
         var quickBox = document.getElementById('dxQuickGrid');
         quickBox.textContent = '';
         if (quick) {
             var qn = DX.testSize(quick), qm = quick.time_limit_minutes || Math.round(qn * 72 / 60);
             var qMine = attemptsFor(history, quick), qProg = progFor(quick);
-            var qa = h('div', { class: 'dx-qact' }, [h('a', { class: 'dx-btn ' + (qProg ? 'solid' : 'outline'), href: testHref(quick), text: qProg ? 'Resume quick check' : (qMine.length ? 'Take it again' : 'Start quick check') })]);
-            var qtext = h('div', {}, [
-                h('h2', { id: 'quick-test', text: 'Quick Diagnostic: mixed review of all units' }),
-                h('p', { text: 'A short check across every unit, best once you have covered most of the course. Early in the year, expect lower scores on units you have not studied yet.' }),
-                h('ul', { class: 'dx-meta' }, [h('li', { text: qn + ' questions' }), h('li', { text: 'about ' + qm + ' min' }), h('li', { text: 'All units' })])
-            ]);
-            if (qProg) { qtext.appendChild(h('p', { class: 'dx-qlast', text: 'In progress, question ' + qNum(qProg) + ' of ' + qProg.qids.length + '.' })); }
+            quickBox.appendChild(h('p', { class: 'dx-eyebrow', text: 'Mixed review' }));
+            quickBox.appendChild(h('h2', { id: 'quick-test', text: 'Quick Diagnostic' }));
+            quickBox.appendChild(h('p', { text: 'A short check across every unit. Best once you have covered most of the course.' }));
+            quickBox.appendChild(h('ul', { class: 'dx-meta' }, [h('li', { text: qn + ' questions' }), h('li', { text: 'about ' + qm + ' min' }), h('li', { text: 'All units' })]));
+            if (qProg) { quickBox.appendChild(h('p', { class: 'dx-qlast', text: 'In progress, question ' + qNum(qProg) + ' of ' + qProg.qids.length + '.' })); }
             else if (qMine.length) {
                 var qs = pctOf(qMine[0]);
-                qtext.appendChild(h('p', { class: 'dx-qlast', text: 'Last result: ' + qs.s.c + ' of ' + qs.s.n + ' (' + qs.pct + '%) on ' + DX.fmtDate(qMine[0].submittedAt) + '.' }));
-                qa.appendChild(h('a', { class: 'dx-btn quiet', href: resultsHref(qMine[0]), text: 'Last results' }));
+                quickBox.appendChild(h('p', { class: 'dx-qlast' }, [document.createTextNode('Last result: ' + qs.s.c + ' of ' + qs.s.n + ' (' + qs.pct + '%) on ' + DX.fmtDate(qMine[0].submittedAt) + '. '), h('a', { href: resultsHref(qMine[0]), text: 'Last results' })]));
             }
-            quickBox.appendChild(h('div', { class: 'dx-qrow' }, [qtext, qa]));
+            quickBox.appendChild(h('span', { class: 'dx-sp' }));
+            quickBox.appendChild(h('a', { class: 'dx-btn outline', href: testHref(quick), text: qProg ? 'Resume quick check' : (qMine.length ? 'Take it again' : 'Start quick check') }));
         } else {
-            document.getElementById('dxQuickPanel').hidden = true;
+            quickBox.hidden = true;
+            document.getElementById('dxPair').classList.add('single');
         }
 
         /* ---- exams ---- */
