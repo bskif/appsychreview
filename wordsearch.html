@@ -213,6 +213,7 @@
                     <a href="flashcards">Flashcards</a>
                     <a href="quiz">Quiz</a>
                     <a href="confusingpairs">Confusing Pairs</a>
+                    <a href="diagnostics">Diagnostic Tests</a>
                 </div>
             </li>
             <li class="dropdown">
@@ -231,7 +232,7 @@
                 <a href="#">About ▾</a>
                 <div class="dropdown-content">
                     <a href="about">About Me</a>
-                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWIai_5oQGUWz3LKioFxQZcebuN-tDsNkhRcqaMsBpWuHceQ/viewform?usp=header" target="_blank">Contact</a>
+                    <a href="contact">Contact</a>
                 </div>
             </li>
             <li>
@@ -317,7 +318,7 @@
             <div class="setup-actions">
                 <button class="btn-main" id="generate-btn" onclick="generatePuzzle()" disabled>Generate Puzzle</button>
             </div>
-            <div class="load-error" id="load-error">Could not load the term list. Please refresh the page and try again.</div>
+            <div class="load-error" id="load-error"></div>
         </div>
 
         <div id="puzzle-area">
@@ -354,12 +355,6 @@
             <p>Word searches pull from the same term bank as our Flashcards and Glossary, so each puzzle doubles as vocabulary review. For the most benefit, keep the word list on <strong>Definitions</strong> (the default): you have to recall the term from its definition first, and only then hunt for it in the grid, which is much stronger practice than matching words you can already see. Switch to the plain term list for an easier warm-up. Start with a single topic while you are learning it, then move to a whole unit as the exam approaches. Teachers can print the puzzle and a separate answer key for a quick warm-up or sub-plan handout.</p>
         </div>
 
-        <div class="ad-banner-outer ad-under-review">
-            <p style="font-size: 0.75rem; color: #999; text-align: center; margin: 0 0 5px 0; letter-spacing: 1px;">ADVERTISEMENT</p>
-            <div class="ad-wrapper-banner">
-                <div style="color: #ccc; font-size: 0.9rem;">[728x90 Ad Unit Placeholder]</div>
-            </div>
-        </div>
     </main>
 
     <div class="print-root">
@@ -368,7 +363,7 @@
     </div>
 
     <footer>
-    <p style="margin-bottom: 15px;">Notice an issue or have a question? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWIai_5oQGUWz3LKioFxQZcebuN-tDsNkhRcqaMsBpWuHceQ/viewform?usp=header" target="_blank">Contact Me</a></p>
+    <p style="margin-bottom: 15px;">Notice an issue or have a question? <a href="contact">Contact Me</a></p>
 
     <p style="margin-bottom: 15px;">
         <a href="privacy" style="color: #666; font-weight: normal; text-decoration: underline; margin-right: 15px;">Privacy Policy</a>
@@ -557,7 +552,9 @@
             applyDeepLink();
         }).catch(() => {
             document.getElementById('pool-info').textContent = '';
-            document.getElementById('load-error').style.display = 'block';
+            var le = document.getElementById('load-error');
+            le.textContent = 'Could not load the term list. Please refresh the page and try again.';
+            le.style.display = 'block';
         });
 
         // --- DEEP LINKS ---------------------------------------------------------------------------

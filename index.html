@@ -314,6 +314,8 @@
             box-shadow: 0 6px 14px rgba(0,0,0,0.12);
         }
 
+        .tools-grid .menu-card.featured.wide { grid-column: 1 / -1; }
+
         .featured-badge {
             position: absolute;
             top: -12px;
@@ -508,6 +510,7 @@
                     <a href="flashcards">Flashcards</a>
                     <a href="quiz">Quiz</a>
                     <a href="confusingpairs">Confusing Pairs</a>
+                    <a href="diagnostics">Diagnostic Tests</a>
                 </div>
             </li>
             <li class="dropdown">
@@ -526,7 +529,7 @@
                 <a href="#">About ▾</a>
                 <div class="dropdown-content">
                     <a href="about">About Me</a>
-                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWIai_5oQGUWz3LKioFxQZcebuN-tDsNkhRcqaMsBpWuHceQ/viewform?usp=header" target="_blank">Contact</a>
+                    <a href="contact">Contact</a>
                 </div>
             </li>
             <li>
@@ -540,7 +543,7 @@
             <div class="hero-copy">
                 <h1>🧠 Psych Review Hub</h1>
                 <p class="hero-tagline">Master AP Psychology with interactive tools and engaging games.</p>
-                <p class="hero-lede">Whether you are cramming for a unit test or preparing for the big exam in May, we have exactly what you need to succeed. Dive into a comprehensive database of key terms and AP-style quiz questions, plus hundreds of unique practice sets across our Confusing Pairs, Connections, and Oddball games. Start reviewing below to lock in that 5!</p>
+                <p class="hero-lede">Whether you are cramming for a unit test or preparing for the big exam in May, we have exactly what you need to succeed. Dive into a comprehensive database of key terms and AP-style quiz questions, plus diagnostic tests with full practice exams and hundreds of unique practice sets across our Confusing Pairs, Connections, and Oddball games. Start reviewing below to lock in that 5!</p>
                 <div class="hero-actions">
                     <a href="quiz" class="btn-solid">Take the Quiz</a>
                     <a href="studyguide" class="btn-outline">Browse Study Guides</a>
@@ -549,7 +552,7 @@
 
             <div class="hero-stats">
                 <a href="glossary" class="stat-tile tile-half"><strong id="stat-terms">818</strong><span>Key terms</span></a>
-                <a href="quiz" class="stat-tile tile-half"><strong id="stat-questions">1,031</strong><span>Quiz questions</span></a>
+                <a href="quiz" class="stat-tile tile-half"><strong id="stat-questions">1,836</strong><span>Practice questions</span></a>
 
                 <div class="stat-tile tile-countdown" id="countdown-tile">
                     <div class="countdown-number" id="countdown-number"></div>
@@ -559,7 +562,7 @@
                     </div>
                 </div>
 
-                <a href="#study-tools" class="stat-tile tile-third"><strong id="stat-tools">12</strong><span>Study tools &amp; games</span></a>
+                <a href="#study-tools" class="stat-tile tile-third"><strong id="stat-tools">13</strong><span>Study tools &amp; games</span></a>
                 <a href="studyguide" class="stat-tile tile-third"><strong>41</strong><span>Topic study guides</span></a>
                 <a href="psych-hub" class="stat-tile tile-third"><strong>Daily</strong><span>Puzzle &amp; badges</span></a>
             </div>
@@ -619,12 +622,6 @@
             </div>
         </div>
 
-        <div class="ad-banner-outer ad-under-review">
-            <p style="font-size: 0.75rem; color: #999; text-align: center; margin: 0 0 5px 0; letter-spacing: 1px;">ADVERTISEMENT</p>
-            <div class="ad-wrapper-banner">
-                <div style="color: #ccc; font-size: 0.9rem;">[728x90 Ad Unit Placeholder]</div>
-            </div>
-        </div>
     </div>
 
     <section class="band band-tools" id="study-tools">
@@ -677,6 +674,16 @@
                         <p class="card-desc">Master similar terms by matching definitions correctly.</p>
                     </div>
                     <a href="confusingpairs" class="play-btn">Practice</a>
+                </div>
+
+                <div class="menu-card featured wide">
+                    <span class="featured-badge">New</span>
+                    <div class="icon-chip">🎯</div>
+                    <div>
+                        <div class="card-title">Diagnostic Tests</div>
+                        <p class="card-desc">Take a unit test, a quick diagnostic or a full practice exam and see which topics to review next. Build a custom test on exactly the topics you choose, and your results are saved in your browser.</p>
+                        <a href="diagnostics" class="play-btn">Take a Test</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -757,19 +764,13 @@
     <div class="container" style="margin-top: 50px;">
         <div class="how-to-use">
             <h2>How to Use This Site</h2>
-            <p>Most students get the best results by working through these tools in order. Start with the <strong>Study Guides</strong> to build a solid understanding of each unit, then use the <strong>Glossary</strong> or <strong>Flashcards</strong> to lock in vocabulary. Once a unit feels solid, test yourself with the <strong>Quiz</strong> for instant feedback and detailed explanations on every question. In the weeks before the exam, switch flashcards and quizzes over to "All Units" mode instead of a single unit &mdash; mixing units together (rather than drilling one at a time) is one of the most well-supported study strategies for long-term retention, and it mirrors how the real AP exam jumps between topics. The games are built for the same purpose in a lower-pressure format, so use them whenever you want a break from straight review without losing study time.</p>
+            <p>Most students get the best results by working through these tools in order. Start with the <strong>Study Guides</strong> to build a solid understanding of each unit, then use the <strong>Glossary</strong> or <strong>Flashcards</strong> to lock in vocabulary. Once a unit feels solid, test yourself with the <strong>Quiz</strong> for instant feedback and detailed explanations on every question. Then take a unit test in <strong>Diagnostic Tests</strong> to see exactly which topics need more work, and save the full practice exams for when test day gets close. In the weeks before the exam, switch flashcards and quizzes over to "All Units" mode instead of a single unit &mdash; mixing units together (rather than drilling one at a time) is one of the most well-supported study strategies for long-term retention, and it mirrors how the real AP exam jumps between topics. The games are built for the same purpose in a lower-pressure format, so use them whenever you want a break from straight review without losing study time.</p>
         </div>
 
-        <div class="ad-under-review" style="text-align: center; margin: 60px auto 20px auto;">
-            <p style="font-size: 0.75rem; color: #999; text-align: center; margin: 0 0 5px 0; letter-spacing: 1px;">ADVERTISEMENT</p>
-            <div style="width: 300px; min-height: 250px; display: inline-flex; justify-content: center; align-items: center; background: rgba(0,0,0,0.02); border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border: 1px dashed #ccc;">
-                <div style="color: #ccc; font-size: 0.9rem;">[300x250 Ad Unit Placeholder]</div>
-            </div>
-        </div>
     </div>
 
      <footer>
-    <p style="margin-bottom: 15px;">Notice an issue or have a question? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWIai_5oQGUWz3LKioFxQZcebuN-tDsNkhRcqaMsBpWuHceQ/viewform?usp=header" target="_blank">Contact Me</a></p>
+    <p style="margin-bottom: 15px;">Notice an issue or have a question? <a href="contact">Contact Me</a></p>
 
     <p style="margin-bottom: 15px;">
         <a href="privacy" style="color: #666; font-weight: normal; text-decoration: underline; margin-right: 15px;">Privacy Policy</a>
@@ -818,10 +819,24 @@
             // Key terms
             load('terms.json').then(function (t) { if (t) show('stat-terms', t.length); }).catch(function () {});
 
-            // Quiz questions = the main quiz bank + the Quick Check (study guide) bank.
-            // Both must load; otherwise the typed placeholder stays rather than show a partial total.
-            Promise.all([load('quiz.json'), load('studyquiz.json')]).then(function (r) {
-                if (r[0] && r[1]) show('stat-questions', r[0].length + r[1].length);
+            // Practice questions = the main quiz bank + the Quick Check (study guide) bank
+            // + the published diagnostic questions that are not already in those two banks.
+            // All three must load; otherwise the typed placeholder stays rather than show a partial total.
+            function norm(t) { return String(t || '').toLowerCase().replace(/[^a-z0-9]/g, ''); }
+            Promise.all([
+                load('quiz.json'),
+                load('studyquiz.json'),
+                fetch('diagnostic_tests.json').then(function (r) { if (!r.ok) throw new Error('diagnostic_tests.json'); return r.json(); })
+            ]).then(function (r) {
+                if (!r[0] || !r[1] || !r[2] || !r[2].questions) return;
+                const seen = new Set();
+                r[0].concat(r[1]).forEach(function (q) { seen.add(norm(q.question)); });
+                let extra = 0;
+                Object.keys(r[2].questions).forEach(function (id) {
+                    const q = r[2].questions[id];
+                    if (q.status === 'published' && !seen.has(norm(q.question))) { extra++; }
+                });
+                show('stat-questions', r[0].length + r[1].length + extra);
             }).catch(function () {});
         })();
         // END LIVE STATS

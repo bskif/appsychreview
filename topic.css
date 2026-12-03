@@ -87,6 +87,8 @@ a:focus-visible, summary:focus-visible {
     color: #667784;
     margin: 0;
 }
+.updated a { color: inherit; text-decoration: underline; }
+.updated.edu-note { margin-top: 6px; }
 
 /* Guided notes card */
 .notes-card {
