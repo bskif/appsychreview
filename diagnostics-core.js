@@ -418,9 +418,14 @@
         return { ok: true, topics: topics, n: n, name: name, timed: timedStr === '1', avail: avail };
     };
 
-    /* Spread n questions over the topics in line with how often the AP exam covers them.
-       Every topic gets one when there is room; no topic is given more than it has. */
-    function allocate(ctx, topics, counts, n) {
+    /* A topic is scored once it has this many questions in one test (see DX.rule.topic) */
+    DX.JUDGE_MIN = 3;
+
+    /* Spread n questions over the topics. Every topic first gets enough questions to be scored
+       (3, or as many as the test can afford), and the rest are spread in line with how often the
+       AP exam covers each topic. No topic is given more than it has. preview=true removes the
+       random tie-breaking so the builder can show the split before the test starts. */
+    function allocate(ctx, topics, counts, n, preview) {
         var w = {}, total = 0, res = {};
         topics.forEach(function (id) {
             w[id] = Math.max(0.5, (ctx.weights[id] && ctx.weights[id].avg) || 1);
@@ -428,12 +433,15 @@
             res[id] = 0;
         });
         var given = 0;
-        if (n >= topics.length) { topics.forEach(function (id) { res[id] = 1; given++; }); }
+        var floor = topics.length ? Math.min(DX.JUDGE_MIN, Math.floor(n / topics.length)) : 0;
+        if (floor > 0) {
+            topics.forEach(function (id) { res[id] = Math.min(floor, counts[id] || 0); given += res[id]; });
+        }
         while (given < n) {
             var best = null, bestVal = -Infinity;
             topics.forEach(function (id) {
                 if (res[id] >= counts[id]) { return; }
-                var v = n * w[id] / total - res[id] + Math.random() * 0.4;
+                var v = n * w[id] / total - res[id] + (preview ? w[id] / 1000 : Math.random() * 0.4);
                 if (v > bestVal) { bestVal = v; best = id; }
             });
             if (!best) { break; }
@@ -442,10 +450,30 @@
         return res;
     }
 
+    /* The split a custom test of n questions would use, without the random tie-breaking */
+    DX.customSplit = function (ctx, topics, n) {
+        return allocate(ctx, topics, DX.customCounts(ctx), n, true);
+    };
+
+    /* A custom test link for topics that came back too thin to score: 3 questions each,
+       at most DX.CUSTOM_MAX questions, heaviest AP topics first. */
+    DX.clearerReadSpec = function (ctx, ids) {
+        var counts = DX.customCounts(ctx);
+        var ok = ids.filter(function (id) { return counts[id] > 0; });
+        ok.sort(function (a, b) {
+            var wa = (ctx.weights[a] && ctx.weights[a].avg) || 0, wb = (ctx.weights[b] && ctx.weights[b].avg) || 0;
+            return wb - wa || parseFloat(a) - parseFloat(b);
+        });
+        var cap = Math.floor(DX.CUSTOM_MAX / DX.JUDGE_MIN);
+        var use = ok.slice(0, cap).sort(function (a, b) { return parseFloat(a) - parseFloat(b); });
+        var n = use.reduce(function (a, id) { return a + Math.min(DX.JUDGE_MIN, counts[id]); }, 0);
+        return { topics: use, n: n, name: 'Clearer read', left: ok.length - use.length };
+    };
+
     /* Make a test object the test page can run, shaped like a drawn test from the data file */
     DX.customTest = function (ctx, spec) {
         var counts = DX.customCounts(ctx);
-        var res = allocate(ctx, spec.topics, counts, spec.n);
+        var res = allocate(ctx, spec.topics, counts, spec.n, false);
         var slots = [];
         spec.topics.forEach(function (id) { if (res[id] > 0) { slots.push({ topic: id, count: res[id], skill_focused: false, content_sets: true }); } });
         var key = spec.topics.join(',') + '|' + spec.n;
