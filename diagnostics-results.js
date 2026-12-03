@@ -157,6 +157,22 @@
         return p;
     }
 
+    /* A prompt to take a short follow-up test when some topics are too thin to score */
+    function clearerRead(S, scopeKey) {
+        var thin = Object.keys(S.topic).filter(function (id) { return DX.rule.topic(S.topic[id], scopeKey) === 'thin'; });
+        if (!thin.length) { return null; }
+        var spec = DX.clearerReadSpec(ctx, thin);
+        if (!spec.topics.length) { return null; }
+        var names = spec.topics.map(function (id) { return id + ' ' + ((ctx.topics[id] && ctx.topics[id].title) || ''); });
+        var box = h('div', { class: 'dx-notice' }, [
+            h('p', { text: 'Not enough questions yet to score: ' + names.join(', ') + '.' }),
+            h('p', { text: 'A short test on just these topics gives you a clear score on each. It takes about ' + Math.round(spec.n * 72 / 60) + ' minutes at the real exam pace.' }),
+            h('a', { class: 'dx-btn solid', href: DX.customHref(spec, previewSuffix), text: 'Take ' + (/^(8|11|18)$/.test(String(spec.n)) ? 'an ' : 'a ') + spec.n + '-question test on these topics' })
+        ]);
+        if (spec.left > 0) { box.appendChild(h('p', { text: spec.left + ' more thin topic' + (spec.left === 1 ? '' : 's') + ' will show up here after you finish this one.' })); }
+        return box;
+    }
+
     /* ---------- tab: units and topics ---------- */
     function unitsAndTopics() {
         var p = unitsPanel || (unitsPanel = h('div'));
@@ -181,6 +197,8 @@
 
         p.appendChild(h('h3', { class: 'dx-group-title', text: 'Topics' }));
         p.appendChild(h('p', { class: 'dx-note', text: 'A topic gets a full score with at least 3 questions in one test, or 5 across your tests. With fewer, a score swings too much to trust, so it is shown in gray. The tag shows how often the topic appears on real AP practice exams.' }));
+        var cr = clearerRead(S, scope === 'this' ? 'this' : 'all');
+        if (cr) { p.appendChild(cr); }
         var ids = Object.keys(S.topic).sort(function (a, b) { return parseFloat(a) - parseFloat(b); });
         if (!ids.length) {
             p.appendChild(h('p', { class: 'dx-empty', text: 'No topic questions in these results.' }));
@@ -229,6 +247,8 @@
     function studyPlan() {
         var p = h('div');
         p.appendChild(h('h2', { text: 'Your study plan' }));
+        var cr2 = clearerRead(A.poolStats, 'all');
+        if (cr2) { p.appendChild(cr2); }
         var pri = DX.priorities(ctx, A);
         var skills = DX.skillPriorities(A);
 
