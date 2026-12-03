@@ -24,7 +24,7 @@
         { n: 'Unit 5', s: 'Mental and Physical Health', t: '5.1,5.2,5.3,5.4,5.5' }
     ];
 
-    var ctx, counts, groups = [], SEL = {}, WANT = 20, LEN = 0, TIMED = false;
+    var ctx, counts, groups = [], SEL = {}, WANT = 20, PICKED = false, LEN = 0, TIMED = false;
 
     function unitNum(u) { return parseInt(String(u).replace('Unit ', ''), 10); }
     function setSel(ids) { SEL = {}; ids.forEach(function (id) { if (counts[id] > 0) { SEL[id] = true; } }); }
@@ -138,6 +138,12 @@
         $('dxAvail').textContent = String(avail);
         $('dxTopicCount').textContent = s.length ? (s.length + ' topic' + (s.length === 1 ? '' : 's') + ' selected') : 'No topics selected';
         var max = Math.min(avail, DX.CUSTOM_MAX);
+        var need = s.length * DX.JUDGE_MIN;
+        /* Until the student picks a length, suggest the shortest one that can score every topic */
+        if (!PICKED) {
+            var starts = DX.CUSTOM_LENGTHS.filter(function (o) { return o >= Math.max(20, need); });
+            WANT = starts.length ? starts[0] : DX.CUSTOM_MAX;
+        }
         var fits = DX.CUSTOM_LENGTHS.filter(function (o) { return o <= max; });
         var okLens = fits.filter(function (o) { return o <= WANT; });
         LEN = !max ? 0 : (okLens.length ? okLens[okLens.length - 1] : (fits.length ? fits[0] : max));
@@ -146,12 +152,27 @@
         DX.CUSTOM_LENGTHS.forEach(function (o) {
             var b = h('button', { type: 'button', text: String(o), 'aria-pressed': String(o === LEN) });
             b.disabled = o > max;
-            b.addEventListener('click', function () { WANT = o; update(false); });
+            b.addEventListener('click', function () { WANT = o; PICKED = true; update(false); });
             box.appendChild(b);
         });
         $('dxLenHelp').textContent = max
             ? (max < 10 ? 'Only ' + max + ' questions are available for these topics, so that is what you will get.' : 'Up to ' + max + ' for these topics.')
             : 'Select at least one topic to begin.';
+        var split = $('dxSplit');
+        if (LEN && s.length) {
+            var sp = DX.customSplit(ctx, s.map(function (t) { return t.id; }), LEN);
+            var vals = s.map(function (t) { return sp[t.id]; });
+            var mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals);
+            if (mn >= DX.JUDGE_MIN) {
+                split.textContent = (mn === mx ? 'About ' + mn : 'About ' + mn + ' to ' + mx) + ' questions per topic, enough to give you a score on every topic.';
+            } else if (need <= max) {
+                var bigger = DX.CUSTOM_LENGTHS.filter(function (o) { return o >= need && o <= max; })[0];
+                split.textContent = 'At ' + LEN + ' questions, some topics get only ' + mn + ', which is too few for a score. ' +
+                    (bigger ? 'Choose ' + bigger + ' or more to get a score on every topic.' : 'Choose fewer topics to get a score on every topic.');
+            } else {
+                split.textContent = 'A score needs ' + DX.JUDGE_MIN + ' questions per topic, and one test holds up to ' + DX.CUSTOM_MAX + '. With this many topics, some will be too thin to score. For a full read on each topic, choose fewer topics, such as one part of a unit.';
+            }
+        } else { split.textContent = ''; }
         $('dxTmHelp').textContent = LEN ? ('About ' + Math.round(LEN * 72 / 60) + ' minutes, the real exam pace of 72 seconds a question.') : '';
         var note = $('dxThin');
         var thin = s.filter(function (t) { return t.n <= 6; });
@@ -180,7 +201,7 @@
         var pre = DX.param('topics');
         if (pre) { setSel(pre.split(',').map(function (x) { return x.trim(); })); }
         var preN = parseInt(DX.param('n'), 10);
-        if (preN > 0) { WANT = preN; }
+        if (preN > 0) { WANT = preN; PICKED = true; }
 
         $('dxName').addEventListener('input', function () { $('dxLinkRow').hidden = true; $('dxCopied').textContent = ''; });
         document.querySelectorAll('input[name="dxTm"]').forEach(function (r) {
