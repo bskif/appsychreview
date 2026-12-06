@@ -16,7 +16,7 @@
       if (s) {
         P.n = Math.min(10, Math.max(2, parseInt(s.n, 10) || 4));
         P.start = s.start === 0 ? 0 : MAXB;
-        P.pos = s.pos === 'right' ? 'right' : 'bottom';
+        P.pos = (s.pos === 'right' || s.pos === 'left') ? s.pos : 'bottom';
         P.order = s.order === 'shuffle' ? 'shuffle' : 'slide';
         P.set = s.set || ''; P.mode = s.mode || '';
         if (s.teams) P.teams = s.teams.slice(0, 10).map(function (t) {
@@ -100,7 +100,9 @@
   function renderTeams() {
     var el = $('teams'); el.innerHTML = '';
     el.style.setProperty('--cols', P.n);
-    el.style.setProperty('--cols-side', P.n <= 5 ? 1 : 2);
+    var side = P.n <= 4 ? 1 : 2;
+    el.style.setProperty('--cols-side', side);
+    el.style.setProperty('--rows', Math.ceil(P.n / side));
     for (var i = 0; i < P.n; i++) el.appendChild(card(i));
   }
   function card(i) {
@@ -127,7 +129,11 @@
   }
 
   /* ---------- settings, layout, fullscreen ---------- */
-  function applyLayout() { document.body.classList.toggle('layout-right', P.pos === 'right'); }
+  function applyLayout() {
+    document.body.classList.toggle('layout-right', P.pos === 'right');
+    document.body.classList.toggle('layout-left', P.pos === 'left');
+    document.body.classList.toggle('layout-side', P.pos !== 'bottom');
+  }
   var armT = null, resetBtn = $('btnReset');
   function disarm() { resetBtn.classList.remove('armed'); resetBtn.textContent = 'Reset scores'; clearTimeout(armT); armT = null; }
 
@@ -155,6 +161,22 @@
       disarm(); P.teams.forEach(function (t) { t.score = P.start; }); save(); renderTeams();
     });
 
+    var ro = $('rulesOverlay');
+    function renderRules() {
+      var list = (DATA.rules && (DATA.rules[P.mode] || DATA.rules.easy)) || [];
+      $('rulesList').innerHTML = list.map(function (r) { return '<li><span>' + esc(r) + '</span></li>'; }).join('');
+      $('rulesSub').textContent = DATA.title + ' · ' + (P.mode === 'hard' ? 'Hard Mode' : 'Easy Mode');
+    }
+    function rulesOpen(o) {
+      if (o) renderRules();
+      ro.classList.toggle('open', o);
+      if (o) $('rulesClose').focus(); else $('btnRules').focus();
+    }
+    if (!DATA.rules) $('btnRules').style.display = 'none';
+    $('btnRules').addEventListener('click', function () { rulesOpen(!ro.classList.contains('open')); });
+    $('rulesClose').addEventListener('click', function () { rulesOpen(false); });
+    ro.addEventListener('click', function (e) { if (e.target === ro) rulesOpen(false); });
+
     var fs = $('btnFs');
     function fsSync() { fs.textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen'; }
     if (!document.documentElement.requestFullscreen) { fs.style.display = 'none'; }
@@ -163,11 +185,14 @@
 
     document.addEventListener('keydown', function (e) {
       var tag = (e.target && e.target.tagName) || '';
+      if (e.key === 'Escape' && ro.classList.contains('open')) { rulesOpen(false); return; }
+      if (ro.classList.contains('open')) { if (e.key === 'r' || e.key === 'R') rulesOpen(false); return; }
       if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA' || e.ctrlKey || e.metaKey || e.altKey) return;
       if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
       else if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
       else if ((e.key === ' ' || e.key === 'Enter') && tag !== 'BUTTON') { e.preventDefault(); if (cur.revealed) go(1); else toggleReveal(); }
       else if (e.key === 'f' || e.key === 'F') { fs.click(); }
+      else if (e.key === 'r' || e.key === 'R') { rulesOpen(true); }
     });
   }
   init();
