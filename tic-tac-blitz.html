@@ -4,12 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<script>try{if(localStorage.getItem('psychTTBTheme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
 <title>Tic Tac Blitz | Psych Review Hub</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
 <style>
-:root { --bg:#1b1235; --bg2:#22163f; --panel:#2c2050; --lav:#b9a9e8; --ink:#22163f; --red:#d64541; --green:#27ae60; --font:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif; }
+:root { --primary:#2c3e50; --accent:#3498db; --bg:#f4f7f6; --text:#333; --warm:#d97a3d; --warm-soft:#fdf1e6; --hair:#dfe6ea; --red:#d64541; --green:#27ae60; --lav:#3498db; --ink:#2c3e50; --font:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; --head:'Fraunces',Georgia,serif; }
 * { box-sizing:border-box; }
 html,body { margin:0; height:100%; }
 body { background:radial-gradient(1200px 700px at 15% 0%,#36266a 0%,var(--bg) 60%); color:#fff; font-family:var(--font); overflow:hidden; }
@@ -108,7 +109,7 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
 /* blitz pop-up */
 .modal-back { position:fixed; inset:0; background:rgba(8,4,20,.78); display:none; align-items:center; justify-content:center; z-index:60; padding:20px; }
 .modal-back.open { display:flex; }
-.modal { width:min(640px,100%); background:linear-gradient(160deg,#352764,#1d1338); border:3px solid var(--tc,#fff); border-radius:22px; padding:clamp(20px,4vh,40px) clamp(18px,3vw,40px); text-align:center; box-shadow:0 0 70px color-mix(in srgb,var(--tc,#fff) 55%,transparent), 0 24px 70px rgba(0,0,0,.6); animation:mpop .35s cubic-bezier(.2,1.4,.4,1); }
+.modal { width:min(640px,100%); background:linear-gradient(160deg,#352764,#1d1338); border:3px solid var(--tc,#3498db); border-radius:22px; padding:clamp(20px,4vh,40px) clamp(18px,3vw,40px); text-align:center; box-shadow:0 0 70px color-mix(in srgb,var(--tc,#fff) 55%,transparent), 0 24px 70px rgba(0,0,0,.6); animation:mpop .35s cubic-bezier(.2,1.4,.4,1); }
 @keyframes mpop { from { transform:scale(.7); opacity:0; } to { transform:scale(1); opacity:1; } }
 .modal .mbadge { width:clamp(76px,14vh,120px); height:clamp(76px,14vh,120px); border-radius:24px; background:var(--tc); color:var(--ts); display:grid; place-items:center; margin:0 auto 12px; }
 .modal .mbadge svg { width:62%; height:62%; }
@@ -141,6 +142,37 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
 .rules-close { margin-top:clamp(10px,2vh,20px); background:var(--lav); color:var(--ink); border:none; border-radius:10px; padding:.7em 1.8em; font-weight:700; font-size:1rem; cursor:pointer; }
 .rules-close:hover { background:#cdbff2; }
 @media (max-width:760px) { .rcols { grid-template-columns:1fr; } }
+.chip-state { background:rgba(185,169,232,.2); border:1.5px solid rgba(185,169,232,.5); border-radius:999px; padding:5px 14px; font-weight:700; font-size:.9rem; display:none; }
+.clockgroup { display:none; align-items:center; gap:10px; }
+.clock { font-weight:800; font-variant-numeric:tabular-nums; font-size:clamp(1.4rem,3.6vh,2.3rem); background:rgba(0,0,0,.35); border:2px solid rgba(185,169,232,.5); border-radius:12px; padding:2px 16px; min-width:3.6em; text-align:center; }
+.clock.low { color:#ff8d8a; border-color:#ff8d8a; animation:blink 1s steps(2,start) infinite; }
+@keyframes blink { 50% { opacity:.55; } }
+.settings { max-height:calc(100vh - 90px); max-height:calc(100dvh - 90px); overflow-y:auto; }
+.set-block { padding:8px 0; display:none; }
+.set-block label { display:block; color:var(--lav); font-size:.9rem; margin-bottom:6px; }
+.chips { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+.chips button { background:var(--panel); color:#fff; border:1.5px solid rgba(185,169,232,.45); border-radius:8px; padding:6px 11px; font-weight:600; cursor:pointer; }
+.chips button:hover { background:rgba(185,169,232,.25); }
+.chips button.on { background:var(--lav); color:var(--ink); border-color:var(--lav); }
+.chips input { width:72px; background:var(--panel); color:#fff; border:1.5px solid rgba(185,169,232,.45); border-radius:8px; padding:6px 8px; font-size:.95rem; }
+.settings select:disabled,.chips button:disabled,.chips input:disabled { opacity:.45; cursor:not-allowed; }
+.modal .go.danger { background:var(--red); color:#fff; }
+.modal .go.danger:hover { background:#b83632; }
+.wbadges { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin-bottom:12px; }
+.wbadge { width:clamp(70px,13vh,112px); height:clamp(70px,13vh,112px); border-radius:22px; display:grid; place-items:center; }
+.wbadge svg { width:62%; height:62%; }
+.modal.winner h2 { font-size:clamp(1.9rem,6vh,3.2rem); }
+.rank { list-style:none; margin:0 0 clamp(12px,2.4vh,22px); padding:0; max-height:30vh; overflow-y:auto; text-align:left; display:grid; grid-template-columns:1fr 1fr; column-gap:12px; }
+.rank.few { grid-template-columns:1fr; }
+.rank li { display:flex; align-items:center; gap:10px; background:rgba(255,255,255,.07); border-radius:10px; padding:5px 12px; margin:5px 0; font-weight:600; border-left:6px solid var(--tc); }
+.rank li.top { background:rgba(255,255,255,.15); }
+.rank .rk { width:1.6em; color:var(--lav); }
+.rank .rb { width:26px; height:26px; border-radius:7px; background:var(--tc); color:var(--ts); display:grid; place-items:center; flex:0 0 auto; }
+.rank .rb svg { width:16px; height:16px; }
+.rank .rn { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.rank .rs { font-weight:800; }
+#confetti { position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:90; display:none; }
+@media (prefers-reduced-motion:reduce) { .clock.low { animation:none; } }
 .toast { position:fixed; left:50%; bottom:18px; transform:translateX(-50%); background:#fff; color:var(--ink); font-weight:600; padding:10px 18px; border-radius:999px; box-shadow:0 10px 30px rgba(0,0,0,.5); z-index:80; opacity:0; pointer-events:none; transition:opacity .2s; max-width:calc(100vw - 30px); text-align:center; font-size:.92rem; }
 .toast.show { opacity:1; }
 
@@ -152,24 +184,156 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
   .stage,.pos-left .stage,.pos-bottom .stage { grid-column:1; grid-row:2; height:70vw; }
   .pos-bottom .side h2,.pos-bottom .legend { display:block; }
 }
+
+/* ===== Site palette (matches the rest of Psych Review Hub) ===== */
+body { background:var(--bg); color:var(--text); }
+.topbar { background:var(--primary); border-bottom:3px solid var(--accent); }
+.brand { color:#fff; font-family:var(--head); font-weight:700; }
+.brand small { color:#b8c7d6; font-family:var(--font); }
+.round { color:#cfe3f5; }
+.tb-btn { color:#fff; border-color:rgba(255,255,255,.45); }
+.tb-btn:hover { background:var(--accent); border-color:var(--accent); }
+.chip-state { background:rgba(52,152,219,.25); border-color:var(--accent); color:#fff; }
+.clock { background:rgba(255,255,255,.1); border-color:rgba(255,255,255,.5); color:#fff; }
+.clock.low { color:#ffb1ae; border-color:#ffb1ae; }
+.settings { background:#fff; border:1.5px solid var(--hair); box-shadow:0 14px 40px rgba(44,62,80,.28); color:var(--text); }
+.set-row label,.set-block label { color:var(--primary); font-weight:600; }
+.set-row select { background:#fff; color:var(--primary); border-color:#c5d0d8; }
+.chips button { background:#fff; color:var(--primary); border-color:#c5d0d8; }
+.chips button:hover { background:#eaf3fb; }
+.chips button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+.chips input { background:#fff; color:var(--primary); border-color:#c5d0d8; }
+.danger-btn { color:var(--red); }
+.set-note { color:#6b7c8a; }
+.stage { background:var(--bg); }
+.cell { background:#fff; box-shadow:inset 0 0 0 1.5px var(--hair); }
+.cell.empty { background:#fff; }
+.cell:hover:not(:disabled) { box-shadow:0 0 0 3px var(--accent); }
+.cell.win { box-shadow:0 0 0 4px var(--primary), 0 0 22px 6px rgba(52,152,219,.6); }
+.side { background:#e9eff2; border-color:var(--hair); }
+.pos-left .side { border-color:var(--hair); }
+.pos-bottom .side { border-color:var(--hair); }
+.side h2 { color:var(--primary); }
+.team { background:#fff; box-shadow:0 1px 3px rgba(44,62,80,.12); }
+.tname { color:var(--primary); }
+.tname:hover { border-color:#c5d0d8; }
+.tname:focus { border-color:var(--accent); background:#f4f9fd; }
+.tscore { color:var(--primary); }
+.mini.flag { border-color:#c5d0d8; color:var(--red); }
+.legend { color:#6b7c8a; }
+.picker { background:#fff; border-color:var(--accent); box-shadow:0 18px 50px rgba(44,62,80,.35); }
+.picker h3 { color:var(--primary); }
+.pbtn { color:var(--primary); }
+.pbtn:hover { background:#eaf3fb; }
+.pbtn .sw.clear { background:#fff; box-shadow:inset 0 0 0 2px #c5d0d8; }
+.pbtn .sw.keep { background:#eaf6ee; color:var(--green); font-size:1.8rem; font-weight:800; box-shadow:inset 0 0 0 2px #bfe3cb; }
+.ptaken { display:flex; justify-content:center; margin:2px 0 6px; }
+.ptaken .sw { width:64px; height:64px; border-radius:14px; background:var(--tc); color:var(--ts); display:grid; place-items:center; }
+.ptaken .sw svg { width:40px; height:40px; }
+.pnote { margin:0 0 6px; max-width:260px; text-align:center; font-size:.82rem; line-height:1.35; color:#6b7c8a; }
+.pclear { gap:10px; }
+.modal-back,.rules-back { background:rgba(44,62,80,.72); }
+.modal { background:#fff; color:var(--text); box-shadow:0 0 60px color-mix(in srgb,var(--tc,#3498db) 45%,transparent), 0 24px 70px rgba(44,62,80,.45); }
+.modal h2,.rules-card h2 { font-family:var(--head); font-weight:700; color:var(--primary); }
+.modal .who { color:var(--primary); }
+.modal .tot { color:#5d6f7e; }
+.modal .go { background:var(--accent); color:#fff; }
+.modal .go:hover { background:#2a86c4; }
+.modal .go.danger { background:var(--red); }
+.modal .undo { color:var(--primary); border-color:#c5d0d8; }
+.modal .undo:hover { background:#eaf3fb; }
+.rules-card { background:#fff; color:var(--text); border-color:var(--hair); box-shadow:0 20px 60px rgba(44,62,80,.4); }
+.rules-card .rsub { color:#5d6f7e; }
+.rules-card h3 { color:var(--accent); }
+.rules-card ol li { border-bottom-color:var(--hair); }
+.rules-card ol li::before { border-color:var(--accent); color:var(--accent); }
+.rules-card .warn { background:var(--warm-soft); border-left-color:var(--warm); color:#7a3f12; }
+.rules-close { background:var(--accent); color:#fff; }
+.rules-close:hover { background:#2a86c4; }
+.rank li { background:#f4f7f6; }
+.rank li.top { background:#e3f0fb; }
+.rank .rk { color:#6b7c8a; }
+.rank .rs { color:var(--primary); }
+.toast { background:var(--primary); color:#fff; }
+button:focus-visible,select:focus-visible,input:focus-visible { outline-color:var(--accent); }
+
+/* ===== Dark mode (site navy + bright blue) ===== */
+html[data-theme="dark"] body { background:#17222d; color:#e8eef3; }
+html[data-theme="dark"] .topbar { background:#22313f; }
+html[data-theme="dark"] .stage { background:#17222d; }
+html[data-theme="dark"] .cell { background:#2a3b4b; box-shadow:inset 0 0 0 1.5px #3b4f61; }
+html[data-theme="dark"] .cell.empty { background:#2a3b4b; }
+html[data-theme="dark"] .cell.win { box-shadow:0 0 0 4px #fff, 0 0 22px 6px rgba(255,255,255,.55); }
+html[data-theme="dark"] .side { background:#111a23; border-color:#2f4152; }
+html[data-theme="dark"] .side h2 { color:#9fb4c6; }
+html[data-theme="dark"] .team { background:#223140; box-shadow:0 1px 3px rgba(0,0,0,.4); }
+html[data-theme="dark"] .tname,html[data-theme="dark"] .tscore { color:#fff; }
+html[data-theme="dark"] .tname:hover { border-color:#4a6074; }
+html[data-theme="dark"] .tname:focus { background:#2a3b4b; border-color:var(--accent); }
+html[data-theme="dark"] .mini.flag { border-color:#4a6074; color:#ff9a96; }
+html[data-theme="dark"] .mini:disabled { opacity:.35; }
+html[data-theme="dark"] .legend,html[data-theme="dark"] .set-note,html[data-theme="dark"] .pnote { color:#9fb4c6; }
+html[data-theme="dark"] .settings { background:#22313f; border-color:#3b4f61; color:#e8eef3; box-shadow:0 14px 40px rgba(0,0,0,.55); }
+html[data-theme="dark"] .set-row label,html[data-theme="dark"] .set-block label { color:#cfe0ee; }
+html[data-theme="dark"] .set-row select,html[data-theme="dark"] .chips button,html[data-theme="dark"] .chips input { background:#2a3b4b; color:#fff; border-color:#4a6074; }
+html[data-theme="dark"] .chips button:hover { background:#34495c; }
+html[data-theme="dark"] .chips button.on { background:var(--accent); border-color:var(--accent); }
+html[data-theme="dark"] .danger-btn { color:#ff9a96; }
+html[data-theme="dark"] .danger-btn:hover,html[data-theme="dark"] .danger-btn.armed { color:#fff; }
+html[data-theme="dark"] .picker { background:#22313f; border-color:var(--accent); box-shadow:0 18px 50px rgba(0,0,0,.6); }
+html[data-theme="dark"] .picker h3 { color:#cfe0ee; }
+html[data-theme="dark"] .pbtn { color:#e8eef3; }
+html[data-theme="dark"] .pbtn:hover { background:#2f4457; }
+html[data-theme="dark"] .pbtn .sw.clear { background:#fff; box-shadow:none; }
+html[data-theme="dark"] .pbtn .sw.keep { background:#1f3b2c; color:#5fd18a; box-shadow:inset 0 0 0 2px #2f6b48; }
+html[data-theme="dark"] .modal-back,html[data-theme="dark"] .rules-back { background:rgba(5,10,16,.8); }
+html[data-theme="dark"] .modal { background:#22313f; color:#e8eef3; box-shadow:0 0 60px color-mix(in srgb,var(--tc,#3498db) 45%,transparent), 0 24px 70px rgba(0,0,0,.6); }
+html[data-theme="dark"] .modal h2,html[data-theme="dark"] .rules-card h2,html[data-theme="dark"] .modal .who { color:#fff; }
+html[data-theme="dark"] .modal .tot,html[data-theme="dark"] .rules-card .rsub { color:#b4c6d6; }
+html[data-theme="dark"] .modal .undo { color:#e8eef3; border-color:#4a6074; }
+html[data-theme="dark"] .modal .undo:hover { background:#2f4457; }
+html[data-theme="dark"] .rules-card { background:#22313f; color:#e8eef3; border-color:#3b4f61; box-shadow:0 20px 60px rgba(0,0,0,.6); }
+html[data-theme="dark"] .rules-card h3 { color:#6cb6ec; }
+html[data-theme="dark"] .rules-card ol li { border-bottom-color:#35495b; }
+html[data-theme="dark"] .rules-card ol li::before { border-color:#6cb6ec; color:#6cb6ec; }
+html[data-theme="dark"] .rules-card .warn { background:rgba(217,122,61,.18); color:#ffd9bd; }
+html[data-theme="dark"] .rank li { background:#2a3b4b; }
+html[data-theme="dark"] .rank li.top { background:#35506a; }
+html[data-theme="dark"] .rank .rk { color:#9fb4c6; }
+html[data-theme="dark"] .rank .rs { color:#fff; }
+html[data-theme="dark"] .toast { background:#e8eef3; color:#22313f; }
+html[data-theme="dark"] .ptaken .sw { box-shadow:none; }
 </style>
 </head>
 <body>
 <div class="app" id="app">
   <header class="topbar">
     <div class="brand">Tic Tac Blitz<small>Tap a square, then pick the team that earned it</small></div>
+    <span class="chip-state" id="stateChip"></span>
+    <div class="clockgroup" id="clockGroup"><span class="clock" id="clock">20:00</span><button type="button" class="tb-btn" id="btnClock">Start clock</button></div>
     <span class="round" id="roundLbl">Round 1</span>
     <button type="button" class="tb-btn" id="btnRules">Rules</button>
     <button type="button" class="tb-btn" id="btnNew">New round</button>
+    <button type="button" class="tb-btn" id="btnEnd">End game</button>
     <button type="button" class="tb-btn" id="btnSettings" aria-expanded="false" aria-controls="settings">Settings</button>
+    <button type="button" class="tb-btn" id="btnTheme" aria-pressed="false">Dark mode</button>
     <button type="button" class="tb-btn" id="btnFs">Full screen</button>
     <div class="settings" id="settings">
       <div class="set-row"><label for="setTeams">Teams</label>
         <select id="setTeams"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
       <div class="set-row"><label for="setPos">Scoreboard</label>
         <select id="setPos"><option value="bottom">Along the bottom</option><option value="right">Along the right side</option><option value="left">Along the left side</option></select></div>
-      <button type="button" class="danger-btn" id="btnResetScores">Reset all scores and the board</button>
-      <p class="set-note">New round clears the board and keeps the scores. Changing the number of teams removes marks from any team that is taken out. Everything is saved in this browser. R shows the rules. F toggles full screen.</p>
+      <div class="set-row"><label for="setMode">Game type</label>
+        <select id="setMode"><option value="free">Free play</option><option value="timed">Timed</option><option value="goal">First to a set number</option></select></div>
+      <div class="set-block" id="rowTime"><label for="setMinutes">Game length (minutes)</label>
+        <div class="chips" id="timeChips"><button type="button" data-v="5">5</button><button type="button" data-v="10">10</button><button type="button" data-v="15">15</button><button type="button" data-v="20">20</button><button type="button" data-v="30">30</button><button type="button" data-v="45">45</button>
+          <input id="setMinutes" type="number" min="1" max="180" step="1" value="20" aria-label="Custom minutes"></div></div>
+      <div class="set-block" id="rowGoal"><label for="setGoal">First team to this many Tic Tac Blitzes wins</label>
+        <div class="chips" id="goalChips"><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="5">5</button><button type="button" data-v="7">7</button><button type="button" data-v="10">10</button>
+          <input id="setGoal" type="number" min="1" max="50" step="1" value="3" aria-label="Custom goal"></div></div>
+      <p class="set-note" id="lockNote" style="display:none">The clock is running. Pause it to change the game type.</p>
+      <button type="button" class="danger-btn" id="btnResetScores">Start a new game (reset scores and board)</button>
+      <p class="set-note">New round clears the board and keeps the scores. Changing the number of teams removes marks from any team that is taken out. Nothing is saved, so a refresh starts a fresh game. R shows the rules. F toggles full screen.</p>
     </div>
   </header>
 
@@ -225,6 +389,20 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
   </div>
   <button type="button" class="rules-close" id="rulesClose">Close</button>
 </div></div>
+<div class="modal-back" id="endBack"><div class="modal confirm" role="alertdialog" aria-modal="true" aria-labelledby="endTitle" aria-describedby="endText">
+  <h2 id="endTitle" style="font-size:clamp(1.5rem,4.5vh,2.4rem)">End the game?</h2>
+  <p class="who" id="endText"></p>
+  <div class="row"><button type="button" class="go danger" id="endYes">Yes, end game</button><button type="button" class="undo" id="endNo">Keep playing</button></div>
+</div></div>
+<div class="modal-back" id="winBack" style="z-index:70"><div class="modal" id="winModal" role="dialog" aria-modal="true" aria-labelledby="winTitle">
+  <div class="wbadges" id="wBadges"></div>
+  <h2 id="winTitle"></h2>
+  <p class="who" id="winSub"></p>
+  <p class="tot" id="winWhy"></p>
+  <ol class="rank" id="rank"></ol>
+  <div class="row"><button type="button" class="go" id="winNew">Start a new game</button><button type="button" class="undo" id="winClose">Close</button></div>
+</div></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -255,26 +433,16 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
   var $ = function (id) { return document.getElementById(id); };
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]; }); }
 
-  var S = { n:8, pos:'bottom', names:[], scores:[], round:1, cells:[], pending:null };
+  var S = { n:8, pos:'bottom', names:[], scores:[], round:1, cells:[], pending:null, mode:'free', minutes:20, goal:3, timer:{ remaining:1200000, running:false, endAt:0 }, ended:false, result:null };
+  function clamp(v, lo, hi) { v = parseInt(v, 10); return isNaN(v) ? lo : Math.min(hi, Math.max(lo, v)); }
   function blank() { var a = []; for (var i = 0; i < CELLS; i++) a.push(-1); return a; }
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  function save() {}
   function load() {
-    try {
-      var s = JSON.parse(localStorage.getItem(KEY) || 'null');
-      if (s) {
-        S.n = Math.min(10, Math.max(2, parseInt(s.n, 10) || 8));
-        S.pos = (s.pos === 'left' || s.pos === 'right') ? s.pos : 'bottom';
-        S.round = Math.max(1, parseInt(s.round, 10) || 1);
-        if (s.names) S.names = s.names.slice(0, 10).map(function (x) { return String(x || '').slice(0, 24); });
-        if (s.scores) S.scores = s.scores.slice(0, 10).map(function (x) { return Math.max(0, parseInt(x, 10) || 0); });
-        if (s.cells && s.cells.length === CELLS) S.cells = s.cells.map(function (x) { x = parseInt(x, 10); return (x >= 0 && x < 10) ? x : -1; });
-        if (s.pending && typeof s.pending.cell === 'number') S.pending = s.pending;
-      }
-    } catch (e) {}
+    try { localStorage.removeItem(KEY); } catch (e) {}
     while (S.names.length < 10) S.names.push('');
     while (S.scores.length < 10) S.scores.push(0);
-    S.names = S.names.map(function (x, i) { return (!x || /^Pod \d+$/.test(x)) ? 'Team ' + (i + 1) : x; });
-    if (S.cells.length !== CELLS) S.cells = blank();
+    S.names = S.names.map(function (x, i) { return x || 'Team ' + (i + 1); });
+    S.cells = blank();
   }
 
   /* ----- board ----- */
@@ -299,7 +467,7 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
       b.setAttribute('aria-label', 'Row ' + r + ', column ' + c + ', ' + S.names[t]);
     }
   }
-  function paintAll() { for (var i = 0; i < CELLS; i++) paintCell(i, false); boardEl.classList.toggle('locked', !!S.pending); highlight(); }
+  function paintAll() { for (var i = 0; i < CELLS; i++) paintCell(i, false); boardEl.classList.toggle('locked', !!(S.pending || S.ended)); highlight(); }
   function highlight() {
     cellEls.forEach(function (b) { b.classList.remove('win'); });
     if (S.pending) S.pending.lines.forEach(function (i) { cellEls[i].classList.add('win'); });
@@ -307,14 +475,21 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
 
   /* ----- picker ----- */
   var pickBack = $('pickBack'), picker = $('picker'), pickCell = -1, lastFocus = null;
-  function onCell(e) { if (S.pending) return; openPicker(parseInt(e.currentTarget.dataset.i, 10), e.currentTarget); }
+  function onCell(e) { if (S.pending || S.ended) return; openPicker(parseInt(e.currentTarget.dataset.i, 10), e.currentTarget); }
   function openPicker(i, el) {
     pickCell = i; lastFocus = el;
-    var cur = S.cells[i], h = '<h3>Who gets this square?</h3><div class="pgrid" style="--pc:' + Math.min(S.n, 5) + '">';
-    for (var t = 0; t < S.n; t++) {
-      h += '<button type="button" class="pbtn' + (cur === t ? ' cur' : '') + '" data-t="' + t + '" style="--tc:' + TEAMS[t].color + ';--ts:' + TEAMS[t].sym + '" aria-label="' + esc(S.names[t]) + ', ' + NAMES[TEAMS[t].shape] + '"><span class="sw">' + svg(TEAMS[t].shape) + '</span><span class="lab">' + esc(S.names[t]) + '</span></button>';
+    var cur = S.cells[i], h;
+    if (cur >= 0) {
+      h = '<h3>Taken by ' + esc(S.names[cur]) + '</h3><div class="ptaken" style="--tc:' + TEAMS[cur].color + ';--ts:' + TEAMS[cur].sym + '"><span class="sw">' + svg(TEAMS[cur].shape) + '</span></div>' +
+        '<p class="pnote">This square is protected. Clear it first if it was a mistake, then pick a team.</p>' +
+        '<div class="pclear"><button type="button" class="pbtn" data-t="-1" aria-label="Clear this square"><span class="sw clear"></span><span class="lab">Clear</span></button><button type="button" class="pbtn" data-t="keep" aria-label="Keep it"><span class="sw keep">&#10003;</span><span class="lab">Keep</span></button></div>';
+    } else {
+      h = '<h3>Who gets this square?</h3><div class="pgrid" style="--pc:' + Math.min(S.n, 5) + '">';
+      for (var t = 0; t < S.n; t++) {
+        h += '<button type="button" class="pbtn" data-t="' + t + '" style="--tc:' + TEAMS[t].color + ';--ts:' + TEAMS[t].sym + '" aria-label="' + esc(S.names[t]) + ', ' + NAMES[TEAMS[t].shape] + '"><span class="sw">' + svg(TEAMS[t].shape) + '</span><span class="lab">' + esc(S.names[t]) + '</span></button>';
+      }
+      h += '</div>';
     }
-    h += '</div><div class="pclear"><button type="button" class="pbtn" data-t="-1"' + (cur < 0 ? ' disabled' : '') + ' aria-label="Clear this square"><span class="sw clear"></span><span class="lab">Clear</span></button></div>';
     picker.innerHTML = h;
     pickBack.classList.add('open');
     var r = el.getBoundingClientRect(), pw = picker.offsetWidth, ph = picker.offsetHeight, vw = window.innerWidth, vh = window.innerHeight;
@@ -322,13 +497,15 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
     if (y + ph > vh - 8) y = r.top - ph - 8;
     x = Math.max(8, Math.min(x, vw - pw - 8)); y = Math.max(8, Math.min(y, vh - ph - 8));
     picker.style.left = x + 'px'; picker.style.top = y + 'px';
-    var f = picker.querySelector('.pbtn.cur') || picker.querySelector('.pbtn:not(:disabled)'); if (f) f.focus();
+    var f = picker.querySelector('.pbtn[data-t="keep"]') || picker.querySelector('.pbtn:not(:disabled)'); if (f) f.focus();
   }
   function closePicker() { pickBack.classList.remove('open'); pickCell = -1; if (lastFocus) { try { lastFocus.focus(); } catch (e) {} } }
   pickBack.addEventListener('click', function (e) { if (e.target === pickBack) closePicker(); });
   picker.addEventListener('click', function (e) {
     var b = e.target.closest('.pbtn'); if (!b || b.disabled) return;
+    if (b.dataset.t === 'keep') { closePicker(); return; }
     var t = parseInt(b.dataset.t, 10), i = pickCell; lastFocus = null; closePicker();
+    if (t >= 0 && S.cells[i] >= 0) return;
     place(i, t);
   });
 
@@ -368,10 +545,11 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
     $('mBadge').innerHTML = svg(t.shape); $('mBadge').style.background = t.color; $('mBadge').style.color = t.sym;
     $('mWho').textContent = S.names[p.team] + ' got 3 in a row!';
     var n = S.scores[p.team]; $('mTot').textContent = S.names[p.team] + ' now has ' + n + ' Tic Tac Blitz' + (n === 1 ? '' : 'es') + '.';
+    $('mGo').textContent = (S.mode === 'goal' && S.scores[p.team] >= S.goal) ? 'See the winner' : 'Start next round';
     modalBack.classList.add('open'); $('mGo').focus();
   }
   $('mGo').addEventListener('click', function () {
-    S.cells = blank(); S.pending = null; S.round++; save(); modalBack.classList.remove('open'); paintAll(); renderRound();
+    S.cells = blank(); S.pending = null; S.round++; save(); modalBack.classList.remove('open'); paintAll(); renderRound(); checkGoal();
   });
   $('mUndo').addEventListener('click', function () {
     var p = S.pending; if (!p) return;
@@ -405,11 +583,11 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
     inp.addEventListener('input', function () { S.names[t] = inp.value; save(); });
     inp.addEventListener('blur', function () { if (!inp.value.trim()) { inp.value = S.names[t] = 'Team ' + (t + 1); save(); } paintAll(); });
     var minus = row.querySelector('.minus'), plus = row.querySelector('.plus'), flag = row.querySelector('.flag'), sc = row.querySelector('.tscore');
-    minus.disabled = S.scores[t] <= 0;
-    minus.addEventListener('click', function () { if (S.pending) return; if (S.scores[t] > 0) { S.scores[t]--; save(); renderTeams(); } });
-    plus.addEventListener('click', function () { if (S.pending) return; S.scores[t]++; save(); renderTeams(); });
+    minus.disabled = S.scores[t] <= 0 || S.ended; plus.disabled = flag.disabled = S.ended;
+    minus.addEventListener('click', function () { if (S.pending || S.ended) return; if (S.scores[t] > 0) { S.scores[t]--; save(); renderTeams(); } });
+    plus.addEventListener('click', function () { if (S.pending || S.ended) return; S.scores[t]++; save(); renderTeams(); checkGoal(); });
     flag.addEventListener('click', function () {
-      if (S.pending) return;
+      if (S.pending || S.ended) return;
       arm('flag' + t, flag, 'Click the flag again to confirm: ' + S.names[t] + ' loses all its points and squares.', function () {
         S.scores[t] = 0; for (var i = 0; i < CELLS; i++) if (S.cells[i] === t) S.cells[i] = -1;
         save(); paintAll(); renderTeams();
@@ -418,9 +596,145 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
     return row;
   }
 
+  /* ----- game types, clock, end of game ----- */
+  function fmt(ms) { var t = Math.max(0, Math.ceil(ms / 1000)), m = Math.floor(t / 60), x = t % 60; return m + ':' + (x < 10 ? '0' : '') + x; }
+  function remaining() { return S.timer.running ? Math.max(0, S.timer.endAt - Date.now()) : S.timer.remaining; }
+  function resetClock() { S.timer = { remaining: S.minutes * 60000, running: false, endAt: 0 }; }
+  function updateClock() {
+    var r = remaining(), c = $('clock'); c.textContent = fmt(r);
+    c.classList.toggle('low', S.timer.running && r > 0 && r <= 60000);
+  }
+  function renderGameBar() {
+    var timed = S.mode === 'timed', chip = $('stateChip');
+    $('clockGroup').style.display = timed ? 'flex' : 'none';
+    var bc = $('btnClock');
+    bc.style.display = (timed && !S.ended) ? '' : 'none';
+    bc.textContent = S.timer.running ? 'Pause' : (S.timer.remaining < S.minutes * 60000 && S.timer.remaining > 0 ? 'Resume' : 'Start clock');
+    updateClock();
+    if (S.ended) { chip.style.display = 'inline-block'; chip.textContent = 'Game over'; }
+    else if (S.mode === 'goal') { chip.style.display = 'inline-block'; chip.textContent = 'First to ' + S.goal; }
+    else chip.style.display = 'none';
+    $('btnEnd').textContent = S.ended ? 'Show winner' : 'End game';
+    $('btnNew').textContent = S.ended ? 'New game' : 'New round';
+    $('setMode').value = S.mode; $('rowTime').style.display = S.mode === 'timed' ? 'block' : 'none'; $('rowGoal').style.display = S.mode === 'goal' ? 'block' : 'none';
+    $('setMinutes').value = S.minutes; $('setGoal').value = S.goal;
+    [].forEach.call($('timeChips').querySelectorAll('button'), function (b) { b.classList.toggle('on', parseInt(b.dataset.v, 10) === S.minutes); });
+    [].forEach.call($('goalChips').querySelectorAll('button'), function (b) { b.classList.toggle('on', parseInt(b.dataset.v, 10) === S.goal); });
+    var lock = S.timer.running;
+    ['setMode', 'setMinutes', 'setGoal'].forEach(function (id) { $(id).disabled = lock; });
+    [].forEach.call(document.querySelectorAll('.chips button'), function (b) { b.disabled = lock; });
+    $('lockNote').style.display = lock ? 'block' : 'none';
+  }
+  setInterval(function () {
+    if (!S.timer.running) return;
+    if (S.timer.endAt - Date.now() <= 0) { S.timer.remaining = 0; S.timer.running = false; save(); endGame('time'); return; }
+    updateClock();
+  }, 250);
+  $('btnClock').addEventListener('click', function () {
+    if (S.ended) return;
+    if (S.timer.running) { S.timer.remaining = Math.max(0, S.timer.endAt - Date.now()); S.timer.running = false; }
+    else { if (S.timer.remaining <= 0) S.timer.remaining = S.minutes * 60000; S.timer.endAt = Date.now() + S.timer.remaining; S.timer.running = true; }
+    save(); renderGameBar();
+  });
+  function checkGoal() {
+    if (S.mode !== 'goal' || S.ended) return false;
+    for (var t = 0; t < S.n; t++) if (S.scores[t] >= S.goal) { endGame('goal'); return true; }
+    return false;
+  }
+  function endGame(reason) {
+    if (S.ended) return;
+    if (S.timer.running) { S.timer.remaining = Math.max(0, S.timer.endAt - Date.now()); S.timer.running = false; }
+    if (S.pending) { S.pending = null; modalBack.classList.remove('open'); }
+    if (pickBack.classList.contains('open')) { lastFocus = null; closePicker(); }
+    $('endBack').classList.remove('open');
+    var best = 0, ids = [];
+    for (var t = 0; t < S.n; t++) { if (S.scores[t] > best) { best = S.scores[t]; ids = [t]; } else if (S.scores[t] === best && best > 0) ids.push(t); }
+    S.ended = true; S.result = { ids: ids, reason: reason, best: best };
+    save(); paintAll(); renderTeams(); renderGameBar(); showWinner(true);
+  }
+  function newGame() {
+    for (var i = 0; i < 10; i++) S.scores[i] = 0;
+    S.cells = blank(); S.round = 1; S.pending = null; S.ended = false; S.result = null; resetClock();
+    modalBack.classList.remove('open'); $('winBack').classList.remove('open'); stopConfetti();
+    save(); paintAll(); renderTeams(); renderRound(); renderGameBar();
+  }
+  function plural(n) { return n + ' Tic Tac Blitz' + (n === 1 ? '' : 'es'); }
+  function showWinner(burst) {
+    var r = S.result; if (!r) return;
+    var ids = r.ids, title, sub, tcol = '#b9a9e8', tsym = '#22163f';
+    if (!ids.length) { title = 'Game over'; sub = 'No one scored a Tic Tac Blitz this game.'; }
+    else if (ids.length === 1) { title = S.names[ids[0]] + ' wins!'; sub = 'with ' + plural(r.best); tcol = TEAMS[ids[0]].color; }
+    else { var nm = ids.map(function (t) { return S.names[t]; }); title = "It's a tie!"; sub = nm.slice(0, -1).join(', ') + ' and ' + nm[nm.length - 1] + ' tied with ' + plural(r.best); }
+    var why = r.reason === 'time' ? "Time's up!" : r.reason === 'goal' ? 'First to ' + S.goal + '!' : 'Game ended by the teacher';
+    $('winModal').style.setProperty('--tc', tcol); $('winModal').classList.add('winner');
+    $('wBadges').innerHTML = ids.map(function (t) { return '<div class="wbadge" style="background:' + TEAMS[t].color + ';color:' + TEAMS[t].sym + '">' + svg(TEAMS[t].shape) + '</div>'; }).join('');
+    $('winTitle').textContent = title; $('winSub').textContent = sub; $('winWhy').textContent = why;
+    var order = []; for (var t = 0; t < S.n; t++) order.push(t);
+    order.sort(function (a, b) { return S.scores[b] - S.scores[a] || a - b; });
+    var rank = 0, prev = null;
+    $('rank').classList.toggle('few', order.length <= 4);
+    $('rank').innerHTML = order.map(function (t, i) {
+      if (S.scores[t] !== prev) { rank = i + 1; prev = S.scores[t]; }
+      return '<li class="' + (ids.indexOf(t) >= 0 ? 'top' : '') + '" style="--tc:' + TEAMS[t].color + ';--ts:' + TEAMS[t].sym + '"><span class="rk">' + rank + '</span><span class="rb">' + svg(TEAMS[t].shape) + '</span><span class="rn">' + esc(S.names[t]) + '</span><span class="rs">' + S.scores[t] + '</span></li>';
+    }).join('');
+    $('winBack').classList.add('open'); $('winNew').focus();
+    if (burst && ids.length) confetti();
+  }
+  $('winNew').addEventListener('click', newGame);
+  $('winClose').addEventListener('click', function () { $('winBack').classList.remove('open'); stopConfetti(); });
+  $('btnEnd').addEventListener('click', function () {
+    if (S.ended) { showWinner(false); return; }
+    var msg = S.mode === 'timed' ? 'This stops the clock and shows the winner.' : S.mode === 'goal' ? 'This stops the game before anyone reaches ' + S.goal + ' and shows the winner.' : 'This shows the winner based on the current scores.';
+    $('endText').textContent = msg + ' Scores will be locked until you start a new game.';
+    $('endBack').classList.add('open'); $('endNo').focus();
+  });
+  $('endNo').addEventListener('click', function () { $('endBack').classList.remove('open'); $('btnEnd').focus(); });
+  $('endYes').addEventListener('click', function () { endGame('manual'); });
+
+  /* confetti */
+  var conf = { raf: 0, parts: [], t0: 0 };
+  function stopConfetti() { cancelAnimationFrame(conf.raf); conf.parts = []; var c = $('confetti'); c.style.display = 'none'; }
+  function confetti() {
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var c = $('confetti'), ctx = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight; c.style.display = 'block';
+    var cols = TEAMS.map(function (t) { return t.color; }).concat(['#ffffff', '#ffd166']);
+    function burst(x, y, n, dir) {
+      for (var i = 0; i < n; i++) {
+        var a = (dir === 0 ? -Math.PI / 2 : -Math.PI / 2 + dir * (0.25 + Math.random() * 0.5)) + (Math.random() - .5) * 0.9, v = 9 + Math.random() * 13;
+        conf.parts.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, w: 7 + Math.random() * 8, h: 4 + Math.random() * 7, r: Math.random() * 6, vr: (Math.random() - .5) * .4, c: cols[(Math.random() * cols.length) | 0], life: 0 });
+      }
+    }
+    conf.parts = []; conf.t0 = performance.now();
+    burst(c.width * .5, c.height * .95, 140, 0); burst(c.width * .05, c.height * .9, 90, 1); burst(c.width * .95, c.height * .9, 90, -1);
+    var second = false;
+    function frame(now) {
+      var el = now - conf.t0;
+      if (!second && el > 900) { second = true; burst(c.width * .3, c.height * .95, 70, 0); burst(c.width * .7, c.height * .95, 70, 0); }
+      ctx.clearRect(0, 0, c.width, c.height);
+      conf.parts.forEach(function (p) {
+        p.vy += .32; p.vx *= .992; p.x += p.vx; p.y += p.vy; p.r += p.vr; p.life++;
+        ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.globalAlpha = Math.max(0, Math.min(1, 1 - (el - 3200) / 1400)); ctx.fillStyle = p.c; ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); ctx.restore();
+      });
+      if (el < 4600) conf.raf = requestAnimationFrame(frame); else stopConfetti();
+    }
+    conf.raf = requestAnimationFrame(frame);
+  }
+
+  /* settings: game type */
+  $('setMode').addEventListener('change', function () {
+    S.mode = this.value; if (S.mode === 'timed') resetClock(); save(); renderGameBar(); checkGoal();
+  });
+  function setMinutes(v) { S.minutes = clamp(v, 1, 180); resetClock(); save(); renderGameBar(); }
+  function setGoal(v) { S.goal = clamp(v, 1, 50); save(); renderGameBar(); checkGoal(); }
+  $('setMinutes').addEventListener('change', function () { setMinutes(this.value); });
+  $('setGoal').addEventListener('change', function () { setGoal(this.value); });
+  $('timeChips').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b && !b.disabled) setMinutes(b.dataset.v); });
+  $('goalChips').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b && !b.disabled) setGoal(b.dataset.v); });
+
   /* ----- controls ----- */
   function applyPos() { document.body.classList.toggle('pos-left', S.pos === 'left'); document.body.classList.toggle('pos-bottom', S.pos === 'bottom'); }
   $('btnNew').addEventListener('click', function () {
+    if (S.ended) { arm('newgame', $('btnNew'), 'Click New game again to start fresh. Scores and the board reset.', newGame); return; }
     if (S.pending) return;
     var empty = S.cells.every(function (x) { return x < 0; });
     if (empty) { toast('The board is already empty.'); return; }
@@ -436,10 +750,7 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
   $('setPos').addEventListener('change', function () { S.pos = this.value; save(); applyPos(); });
   $('btnResetScores').addEventListener('click', function () {
     var b = this;
-    arm('reset', b, 'Click again to reset every score and clear the board.', function () {
-      for (var i = 0; i < 10; i++) S.scores[i] = 0; S.cells = blank(); S.round = 1; S.pending = null; modalBack.classList.remove('open');
-      save(); paintAll(); renderTeams(); renderRound();
-    });
+    arm('reset', b, 'Click again to reset every score and clear the board.', newGame);
   });
   var rulesBack = $('rulesBack');
   function rulesOpen(o) { rulesBack.classList.toggle('open', o); if (o) { rulesBack.querySelector('.rules-card').scrollTop = 0; $('rulesClose').focus(); } else $('btnRules').focus(); }
@@ -452,6 +763,8 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
   fs.addEventListener('click', function () { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () {}); });
   document.addEventListener('fullscreenchange', fsSync);
   document.addEventListener('keydown', function (e) {
+    if ($('endBack').classList.contains('open')) { if (e.key === 'Escape') { $('endBack').classList.remove('open'); } return; }
+    if ($('winBack').classList.contains('open')) { if (e.key === 'Escape') { $('winBack').classList.remove('open'); stopConfetti(); } return; }
     if (rulesBack.classList.contains('open')) { if (e.key === 'Escape' || e.key === 'r' || e.key === 'R') rulesOpen(false); return; }
     if (e.key === 'Escape' && pickBack.classList.contains('open')) { closePicker(); return; }
     var tag = (e.target && e.target.tagName) || '';
@@ -460,9 +773,21 @@ button:focus-visible,select:focus-visible,input:focus-visible { outline:3px soli
     if ((e.key === 'f' || e.key === 'F') && !modalBack.classList.contains('open') && !pickBack.classList.contains('open')) fs.click();
   });
 
+
+  /* ----- theme (the only thing remembered; default is light) ----- */
+  function applyTheme(dark) {
+    if (dark) document.documentElement.setAttribute('data-theme', 'dark'); else document.documentElement.removeAttribute('data-theme');
+    var b = $('btnTheme'); b.textContent = dark ? 'Light mode' : 'Dark mode'; b.setAttribute('aria-pressed', dark ? 'true' : 'false');
+  }
+  applyTheme(document.documentElement.getAttribute('data-theme') === 'dark');
+  $('btnTheme').addEventListener('click', function () {
+    var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
+    applyTheme(dark);
+    try { if (dark) localStorage.setItem('psychTTBTheme', 'dark'); else localStorage.removeItem('psychTTBTheme'); } catch (e) {}
+  });
   load(); buildBoard(); applyPos();
   $('setTeams').value = String(S.n); $('setPos').value = S.pos;
-  paintAll(); renderTeams(); renderRound(); fsSync();
+  paintAll(); renderTeams(); renderRound(); fsSync(); renderGameBar();
   if (S.pending) showModal();
 })();
 </script>
